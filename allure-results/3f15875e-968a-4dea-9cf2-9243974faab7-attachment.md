@@ -1,0 +1,140 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - link [ref=e6] [cursor=pointer]:
+      - /url: /
+    - generic [ref=e8]:
+      - button "Practice Session" [ref=e10] [cursor=pointer]
+      - combobox [ref=e13]:
+        - option "UI" [selected]
+        - option "API"
+        - option "DataBase"
+        - option "UI Integrations"
+  - generic [ref=e14]:
+    - main [ref=e16]:
+      - generic:
+        - article:
+          - complementary:
+            - generic [ref=e17]:
+              - complementary [ref=e18]:
+                - generic [ref=e20]: Write a script to handle download popup?
+                - generic [ref=e21]:
+                  - heading "Download" [level=1] [ref=e22]
+                  - generic [ref=e23]:
+                    - heading "Text File Downloader" [level=1] [ref=e24]
+                    - paragraph [ref=e25]: Enter some text on the provided field below and then click on download
+                    - textbox "Enter text here" [active] [ref=e26]
+                    - generic [ref=e27]:
+                      - textbox "Filename" [ref=e28]: mytextfile.txt
+                      - button "Download" [ref=e29] [cursor=pointer]
+              - article [ref=e30]:
+                - paragraph [ref=e32]: Scenarios
+                - main [ref=e34]:
+                  - complementary [ref=e35] [cursor=pointer]:
+                    - paragraph [ref=e36] [cursor=pointer]: Write a script to handle download popup?
+                    - img [ref=e37] [cursor=pointer]
+        - generic [ref=e44]:
+          - paragraph [ref=e45]: Actions
+          - list [ref=e46]:
+            - listitem [ref=e47] [cursor=pointer]:
+              - link "Default" [ref=e48] [cursor=pointer]:
+                - /url: /download?sublist=0
+    - complementary [ref=e49]:
+      - generic [ref=e50]:
+        - generic [ref=e54]:
+          - img "searchIcon" [ref=e56]
+          - textbox "Search..." [ref=e58]
+        - list [ref=e61]:
+          - listitem [ref=e62] [cursor=pointer]:
+            - generic [ref=e63] [cursor=pointer]: Web Elements
+            - img [ref=e65] [cursor=pointer]
+          - list [ref=e68]:
+            - listitem [ref=e69]:
+              - link "Text Field" [ref=e70] [cursor=pointer]:
+                - /url: /ui
+                - generic [ref=e71] [cursor=pointer]: Text Field
+            - listitem [ref=e73]:
+              - link "Button" [ref=e74] [cursor=pointer]:
+                - /url: /ui/button
+                - generic [ref=e75] [cursor=pointer]: Button
+            - listitem [ref=e77]:
+              - link "Link" [ref=e78] [cursor=pointer]:
+                - /url: /ui/link
+                - generic [ref=e79] [cursor=pointer]: Link
+            - listitem [ref=e81]:
+              - link "Check Box" [ref=e82] [cursor=pointer]:
+                - /url: /ui/checkbox
+                - generic [ref=e83] [cursor=pointer]: Check Box
+            - listitem [ref=e85]:
+              - link "Radio Button" [ref=e86] [cursor=pointer]:
+                - /url: /ui/radio
+                - generic [ref=e87] [cursor=pointer]: Radio Button
+            - listitem [ref=e89]:
+              - link "Image" [ref=e90] [cursor=pointer]:
+                - /url: /ui/image
+                - generic [ref=e91] [cursor=pointer]: Image
+            - listitem [ref=e93]:
+              - link "Toggle" [ref=e94] [cursor=pointer]:
+                - /url: /ui/toggle
+                - generic [ref=e95] [cursor=pointer]: Toggle
+            - listitem [ref=e97]:
+              - link "Slider" [ref=e98] [cursor=pointer]:
+                - /url: /ui/slider
+                - generic [ref=e99] [cursor=pointer]: Slider
+            - listitem [ref=e101]:
+              - link "Dropdown" [ref=e102] [cursor=pointer]:
+                - /url: /ui/dropdown
+                - generic [ref=e103] [cursor=pointer]: Dropdown
+            - listitem [ref=e105]:
+              - link "Web Table" [ref=e106] [cursor=pointer]:
+                - /url: /ui/table
+                - generic [ref=e107] [cursor=pointer]: Web Table
+            - listitem [ref=e109]:
+              - link "FormValidation" [ref=e110] [cursor=pointer]:
+                - /url: /ui/formValidation
+                - generic [ref=e111] [cursor=pointer]: FormValidation
+            - listitem [ref=e113]:
+              - link "Captcha" [ref=e114] [cursor=pointer]:
+                - /url: /ui/captcha
+                - generic [ref=e115] [cursor=pointer]: Captcha
+            - listitem [ref=e117]:
+              - link "Audio" [ref=e118] [cursor=pointer]:
+                - /url: /ui/audio
+                - generic [ref=e119] [cursor=pointer]: Audio
+            - listitem [ref=e121]:
+              - link "Video" [ref=e122] [cursor=pointer]:
+                - /url: /ui/video
+                - generic [ref=e123] [cursor=pointer]: Video
+          - listitem [ref=e125] [cursor=pointer]:
+            - generic [ref=e126] [cursor=pointer]: X Path
+            - img [ref=e128] [cursor=pointer]
+          - listitem [ref=e130] [cursor=pointer]:
+            - generic [ref=e131] [cursor=pointer]: Popups
+            - img [ref=e133] [cursor=pointer]
+          - listitem [ref=e135] [cursor=pointer]:
+            - generic [ref=e136] [cursor=pointer]: Date & Time Picker
+            - img [ref=e138] [cursor=pointer]
+          - listitem [ref=e140] [cursor=pointer]:
+            - generic [ref=e141] [cursor=pointer]: Scroll
+            - img [ref=e143] [cursor=pointer]
+          - listitem [ref=e145] [cursor=pointer]:
+            - generic [ref=e146] [cursor=pointer]: Synchronization
+            - img [ref=e148] [cursor=pointer]
+          - listitem [ref=e150] [cursor=pointer]:
+            - generic [ref=e151] [cursor=pointer]: Frames
+            - img [ref=e153] [cursor=pointer]
+          - listitem [ref=e155] [cursor=pointer]:
+            - generic [ref=e156] [cursor=pointer]: Mouse Actions
+            - img [ref=e158] [cursor=pointer]
+          - listitem [ref=e160] [cursor=pointer]:
+            - generic [ref=e161] [cursor=pointer]: Keyboard Actions
+            - img [ref=e163] [cursor=pointer]
+          - listitem [ref=e165] [cursor=pointer]:
+            - generic [ref=e166] [cursor=pointer]: Shadow Root Elements
+            - img [ref=e168] [cursor=pointer]
+          - listitem [ref=e170] [cursor=pointer]:
+            - generic [ref=e171] [cursor=pointer]: Others
+            - img [ref=e173] [cursor=pointer]
+```

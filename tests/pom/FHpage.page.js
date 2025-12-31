@@ -14,7 +14,7 @@ export class FHomePage
         this.to=page.locator('//input[@type="text"]').nth(1)
         this.hyd=page.locator('//span[.="Hyderabad"]').last()
         this.fdate=page.locator('.v2VFa- k2khBy rOnAcM z2D4XG')
-        this.frmdate=page.locator('//div[@class="tmT+ZQ"]').nth(2)
+        this.frmdate=page.locator('//button[contains(@class,"paxEPa ZFO-pc")]')
         this.tdate=page.locator('.v2VFa- k2khBy rOnAcM z2D4XG')
         this.todate=page.locator('//button[text()="6"]').first()
         this.srcbtn=page.locator('//span[.="SEARCH"]')

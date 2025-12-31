@@ -1,0 +1,1 @@
+ error occured TypeError: logi.lotl is not a function

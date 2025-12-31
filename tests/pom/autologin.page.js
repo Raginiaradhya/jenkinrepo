@@ -28,6 +28,7 @@ export class Automex
         this.email= page.locator('//input[@placeholder="Email Address"]').first()
         this.pwd1=page.getByPlaceholder('Password')
         this.login=page.locator("//button[.='Login']")
+        page.wa
     }
     async signInpage(un,email)
     {

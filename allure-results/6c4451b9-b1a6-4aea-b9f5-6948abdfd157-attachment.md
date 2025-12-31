@@ -1,0 +1,1832 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - img "Make My Trip" [ref=e8] [cursor=pointer]
+        - list
+      - generic [ref=e10]:
+        - img "MMT's LOGO" [ref=e13] [cursor=pointer]
+        - navigation [ref=e14]:
+          - list [ref=e15]:
+            - listitem [ref=e16]:
+              - link "Flights" [ref=e18] [cursor=pointer]:
+                - /url: /flights/
+                - generic [ref=e21] [cursor=pointer]: Flights
+            - listitem [ref=e22]:
+              - link "Hotels" [ref=e24] [cursor=pointer]:
+                - /url: /hotels/
+                - generic [ref=e27] [cursor=pointer]: Hotels
+            - listitem [ref=e28]:
+              - link "Homestays & Villas" [ref=e30] [cursor=pointer]:
+                - /url: /homestays/
+                - generic [ref=e33] [cursor=pointer]: Homestays & Villas
+            - listitem [ref=e34]:
+              - link "Holiday Packages" [ref=e36] [cursor=pointer]:
+                - /url: /holidays-india/
+                - generic [ref=e39] [cursor=pointer]: Holiday Packages
+            - listitem [ref=e40]:
+              - link "Trains" [ref=e42] [cursor=pointer]:
+                - /url: /railways/
+                - generic [ref=e45] [cursor=pointer]: Trains
+            - listitem [ref=e46]:
+              - link "Buses" [ref=e48] [cursor=pointer]:
+                - /url: /bus-tickets/
+                - generic [ref=e51] [cursor=pointer]: Buses
+            - listitem [ref=e52]:
+              - link "Cabs" [ref=e54] [cursor=pointer]:
+                - /url: /cabs/
+                - generic [ref=e57] [cursor=pointer]: Cabs
+            - listitem [ref=e58]:
+              - link "Visa" [ref=e60] [cursor=pointer]:
+                - /url: //visa.makemytrip.com/
+                - generic [ref=e63] [cursor=pointer]: Visa
+            - listitem [ref=e64]:
+              - link "Forex Card & Currency" [ref=e66] [cursor=pointer]:
+                - /url: https://www.makemytrip.com/forex/
+                - generic [ref=e69] [cursor=pointer]: Forex Card & Currency
+            - listitem [ref=e70]:
+              - link "Travel Insurance" [ref=e72] [cursor=pointer]:
+                - /url: https://insurance.makemytrip.com/insurance/common-landing
+                - generic [ref=e75] [cursor=pointer]: Travel Insurance
+            - listitem [ref=e76]:
+              - generic [ref=e81]: More
+        - list [ref=e83]:
+          - listitem [ref=e84]:
+            - generic [ref=e90] [cursor=pointer]:
+              - generic [ref=e91] [cursor=pointer]: Login or
+              - generic [ref=e92] [cursor=pointer]: Create Account
+        - list [ref=e93]:
+          - listitem [ref=e94]:
+            - generic [ref=e95] [cursor=pointer]:
+              - paragraph [ref=e96] [cursor=pointer]: Country
+              - paragraph [ref=e97] [cursor=pointer]:
+                - generic [ref=e99] [cursor=pointer]: India
+        - list [ref=e101] [cursor=pointer]:
+          - listitem [ref=e102] [cursor=pointer]:
+            - paragraph [ref=e103] [cursor=pointer]: Currency
+            - paragraph [ref=e104] [cursor=pointer]: INR
+    - generic [ref=e108]:
+      - generic [ref=e109]:
+        - generic [ref=e110]:
+          - list [ref=e111]:
+            - listitem [ref=e112] [cursor=pointer]:
+              - generic [ref=e114] [cursor=pointer]: Upto 4 Rooms
+            - listitem [ref=e115] [cursor=pointer]:
+              - generic [ref=e117] [cursor=pointer]: Group Deals
+              - generic [ref=e119] [cursor=pointer]: new
+          - heading "Book Domestic and International Property Online. To list your property click here" [level=1] [ref=e121]:
+            - text: Book
+            - link "Domestic" [ref=e122] [cursor=pointer]:
+              - /url: /hotels/
+            - text: and
+            - link "International" [ref=e123] [cursor=pointer]:
+              - /url: /hotels-international/
+            - text: Property Online. To list your property
+            - link "click here" [ref=e124] [cursor=pointer]:
+              - /url: https://in.goibibo.com/newextranet/login?cmp=mmthomepage
+        - generic [ref=e126]:
+          - generic [ref=e127]:
+            - generic [ref=e129]:
+              - generic [ref=e130]: City, Property name or Location
+              - textbox "City, Property name or Location India" [ref=e131] [cursor=pointer]: Mumbai
+              - paragraph [ref=e132]: India
+            - generic [ref=e133]:
+              - generic [ref=e134]:
+                - generic [ref=e135]: Check-In
+                - textbox "Check-In 14 Dec'25 Sunday" [ref=e136]
+                - paragraph [ref=e137]:
+                  - generic [ref=e138]: "14"
+                  - generic [ref=e139]: Dec
+                  - generic [ref=e140]: "'25"
+                - paragraph [ref=e141]: Sunday
+              - generic [ref=e145]:
+                - generic [ref=e147]:
+                  - paragraph [ref=e149]:
+                    - generic [ref=e151] [cursor=pointer]:
+                      - generic [ref=e152] [cursor=pointer]: "14"
+                      - generic [ref=e153] [cursor=pointer]: Dec
+                      - generic [ref=e154] [cursor=pointer]: "25"
+                  - generic [ref=e155]: "-"
+                  - paragraph [ref=e157]:
+                    - generic [ref=e159] [cursor=pointer]:
+                      - generic [ref=e160] [cursor=pointer]: "15"
+                      - generic [ref=e161] [cursor=pointer]: Dec
+                      - generic [ref=e162] [cursor=pointer]: "25"
+                - generic [ref=e164]:
+                  - button "Next Month" [ref=e165] [cursor=pointer]
+                  - generic [ref=e166]:
+                    - grid [ref=e167]:
+                      - heading "December2025" [ref=e168]:
+                        - generic [ref=e169]:
+                          - text: December
+                          - generic [ref=e170]: "2025"
+                      - rowgroup [ref=e171]:
+                        - row "Su Mo Tu We Th Fr Sa" [ref=e172]:
+                          - columnheader "Su" [ref=e173]:
+                            - generic "Sunday" [ref=e174]: Su
+                          - columnheader "Mo" [ref=e175]:
+                            - generic "Monday" [ref=e176]: Mo
+                          - columnheader "Tu" [ref=e177]:
+                            - generic "Tuesday" [ref=e178]: Tu
+                          - columnheader "We" [ref=e179]:
+                            - generic "Wednesday" [ref=e180]: We
+                          - columnheader "Th" [ref=e181]:
+                            - generic "Thursday" [ref=e182]: Th
+                          - columnheader "Fr" [ref=e183]:
+                            - generic "Friday" [ref=e184]: Fr
+                          - columnheader "Sa" [ref=e185]:
+                            - generic "Saturday" [ref=e186]: Sa
+                      - rowgroup [ref=e187]:
+                        - row "Sun Nov 30 2025 Mon Dec 01 2025 Tue Dec 02 2025 Wed Dec 03 2025 Thu Dec 04 2025 Fri Dec 05 2025 Sat Dec 06 2025" [ref=e188]:
+                          - gridcell "Sun Nov 30 2025" [disabled] [ref=e189]:
+                            - generic [ref=e190]: "30"
+                          - gridcell "Mon Dec 01 2025" [disabled] [ref=e191]:
+                            - generic [ref=e192]: "1"
+                          - gridcell "Tue Dec 02 2025" [disabled] [ref=e193]:
+                            - generic [ref=e194]: "2"
+                          - gridcell "Wed Dec 03 2025" [disabled] [ref=e195]:
+                            - generic [ref=e196]: "3"
+                          - gridcell "Thu Dec 04 2025" [disabled] [ref=e197]:
+                            - generic [ref=e198]: "4"
+                          - gridcell "Fri Dec 05 2025" [disabled] [ref=e199]:
+                            - generic [ref=e200]: "5"
+                          - gridcell "Sat Dec 06 2025" [disabled] [ref=e201]:
+                            - generic [ref=e202]: "6"
+                        - row "Sun Dec 07 2025 Mon Dec 08 2025 Tue Dec 09 2025 Wed Dec 10 2025 Thu Dec 11 2025 Fri Dec 12 2025 Sat Dec 13 2025" [ref=e203]:
+                          - gridcell "Sun Dec 07 2025" [disabled] [ref=e204]:
+                            - generic [ref=e205]: "7"
+                          - gridcell "Mon Dec 08 2025" [disabled] [ref=e206]:
+                            - generic [ref=e207]: "8"
+                          - gridcell "Tue Dec 09 2025" [disabled] [ref=e208]:
+                            - generic [ref=e209]: "9"
+                          - gridcell "Wed Dec 10 2025" [disabled] [ref=e210]:
+                            - generic [ref=e211]: "10"
+                          - gridcell "Thu Dec 11 2025" [disabled] [ref=e212]:
+                            - generic [ref=e213]: "11"
+                          - gridcell "Fri Dec 12 2025" [disabled] [ref=e214]:
+                            - generic [ref=e215]: "12"
+                          - gridcell "Sat Dec 13 2025" [ref=e216] [cursor=pointer]:
+                            - generic [ref=e217] [cursor=pointer]: "13"
+                        - row "Sun Dec 14 2025 Mon Dec 15 2025 Tue Dec 16 2025 Wed Dec 17 2025 Thu Dec 18 2025 Fri Dec 19 2025 Sat Dec 20 2025" [ref=e218]:
+                          - gridcell "Sun Dec 14 2025" [selected] [ref=e219] [cursor=pointer]:
+                            - generic [ref=e220] [cursor=pointer]: "14"
+                          - gridcell "Mon Dec 15 2025" [selected] [ref=e221] [cursor=pointer]:
+                            - generic [ref=e222] [cursor=pointer]: "15"
+                          - gridcell "Tue Dec 16 2025" [ref=e223] [cursor=pointer]:
+                            - generic [ref=e224] [cursor=pointer]: "16"
+                          - gridcell "Wed Dec 17 2025" [ref=e225] [cursor=pointer]:
+                            - generic [ref=e226] [cursor=pointer]: "17"
+                          - gridcell "Thu Dec 18 2025" [ref=e227] [cursor=pointer]:
+                            - generic [ref=e228] [cursor=pointer]: "18"
+                          - gridcell "Fri Dec 19 2025" [ref=e229] [cursor=pointer]:
+                            - generic [ref=e230] [cursor=pointer]: "19"
+                          - gridcell "Sat Dec 20 2025" [ref=e231] [cursor=pointer]:
+                            - generic [ref=e232] [cursor=pointer]: "20"
+                        - row "Sun Dec 21 2025 Mon Dec 22 2025 Tue Dec 23 2025 Wed Dec 24 2025 Thu Dec 25 2025 Fri Dec 26 2025 Sat Dec 27 2025" [ref=e233]:
+                          - gridcell "Sun Dec 21 2025" [ref=e234] [cursor=pointer]:
+                            - generic [ref=e235] [cursor=pointer]: "21"
+                          - gridcell "Mon Dec 22 2025" [ref=e236] [cursor=pointer]:
+                            - generic [ref=e237] [cursor=pointer]: "22"
+                          - gridcell "Tue Dec 23 2025" [ref=e238] [cursor=pointer]:
+                            - generic [ref=e239] [cursor=pointer]: "23"
+                          - gridcell "Wed Dec 24 2025" [ref=e240] [cursor=pointer]:
+                            - generic [ref=e241] [cursor=pointer]: "24"
+                          - gridcell "Thu Dec 25 2025" [ref=e242] [cursor=pointer]:
+                            - generic [ref=e243] [cursor=pointer]: "25"
+                          - gridcell "Fri Dec 26 2025" [ref=e244] [cursor=pointer]:
+                            - generic [ref=e245] [cursor=pointer]: "26"
+                          - gridcell "Sat Dec 27 2025" [ref=e246] [cursor=pointer]:
+                            - generic [ref=e247] [cursor=pointer]: "27"
+                        - row "Sun Dec 28 2025 Mon Dec 29 2025 Tue Dec 30 2025 Wed Dec 31 2025 Thu Jan 01 2026 Fri Jan 02 2026 Sat Jan 03 2026" [ref=e248]:
+                          - gridcell "Sun Dec 28 2025" [ref=e249] [cursor=pointer]:
+                            - generic [ref=e250] [cursor=pointer]: "28"
+                          - gridcell "Mon Dec 29 2025" [ref=e251] [cursor=pointer]:
+                            - generic [ref=e252] [cursor=pointer]: "29"
+                          - gridcell "Tue Dec 30 2025" [ref=e253] [cursor=pointer]:
+                            - generic [ref=e254] [cursor=pointer]: "30"
+                          - gridcell "Wed Dec 31 2025" [ref=e255] [cursor=pointer]:
+                            - generic [ref=e256] [cursor=pointer]: "31"
+                          - gridcell "Thu Jan 01 2026" [disabled] [ref=e257]:
+                            - generic [ref=e258]: "1"
+                          - gridcell "Fri Jan 02 2026" [disabled] [ref=e259]:
+                            - generic [ref=e260]: "2"
+                          - gridcell "Sat Jan 03 2026" [disabled] [ref=e261]:
+                            - generic [ref=e262]: "3"
+                    - grid [ref=e263]:
+                      - heading "January2026" [ref=e264]:
+                        - generic [ref=e265]:
+                          - text: January
+                          - generic [ref=e266]: "2026"
+                      - rowgroup [ref=e267]:
+                        - row "Su Mo Tu We Th Fr Sa" [ref=e268]:
+                          - columnheader "Su" [ref=e269]:
+                            - generic "Sunday" [ref=e270]: Su
+                          - columnheader "Mo" [ref=e271]:
+                            - generic "Monday" [ref=e272]: Mo
+                          - columnheader "Tu" [ref=e273]:
+                            - generic "Tuesday" [ref=e274]: Tu
+                          - columnheader "We" [ref=e275]:
+                            - generic "Wednesday" [ref=e276]: We
+                          - columnheader "Th" [ref=e277]:
+                            - generic "Thursday" [ref=e278]: Th
+                          - columnheader "Fr" [ref=e279]:
+                            - generic "Friday" [ref=e280]: Fr
+                          - columnheader "Sa" [ref=e281]:
+                            - generic "Saturday" [ref=e282]: Sa
+                      - rowgroup [ref=e283]:
+                        - row "Sun Dec 28 2025 Mon Dec 29 2025 Tue Dec 30 2025 Wed Dec 31 2025 Thu Jan 01 2026 Fri Jan 02 2026 Sat Jan 03 2026" [ref=e284]:
+                          - gridcell "Sun Dec 28 2025" [disabled] [ref=e285]:
+                            - generic [ref=e286]: "28"
+                          - gridcell "Mon Dec 29 2025" [disabled] [ref=e287]:
+                            - generic [ref=e288]: "29"
+                          - gridcell "Tue Dec 30 2025" [disabled] [ref=e289]:
+                            - generic [ref=e290]: "30"
+                          - gridcell "Wed Dec 31 2025" [disabled] [ref=e291]:
+                            - generic [ref=e292]: "31"
+                          - gridcell "Thu Jan 01 2026" [ref=e293] [cursor=pointer]:
+                            - generic [ref=e294] [cursor=pointer]: "1"
+                          - gridcell "Fri Jan 02 2026" [ref=e295] [cursor=pointer]:
+                            - generic [ref=e296] [cursor=pointer]: "2"
+                          - gridcell "Sat Jan 03 2026" [ref=e297] [cursor=pointer]:
+                            - generic [ref=e298] [cursor=pointer]: "3"
+                        - row "Sun Jan 04 2026 Mon Jan 05 2026 Tue Jan 06 2026 Wed Jan 07 2026 Thu Jan 08 2026 Fri Jan 09 2026 Sat Jan 10 2026" [ref=e299]:
+                          - gridcell "Sun Jan 04 2026" [ref=e300] [cursor=pointer]:
+                            - generic [ref=e301] [cursor=pointer]: "4"
+                          - gridcell "Mon Jan 05 2026" [ref=e302] [cursor=pointer]:
+                            - generic [ref=e303] [cursor=pointer]: "5"
+                          - gridcell "Tue Jan 06 2026" [ref=e304] [cursor=pointer]:
+                            - generic [ref=e305] [cursor=pointer]: "6"
+                          - gridcell "Wed Jan 07 2026" [ref=e306] [cursor=pointer]:
+                            - generic [ref=e307] [cursor=pointer]: "7"
+                          - gridcell "Thu Jan 08 2026" [ref=e308] [cursor=pointer]:
+                            - generic [ref=e309] [cursor=pointer]: "8"
+                          - gridcell "Fri Jan 09 2026" [ref=e310] [cursor=pointer]:
+                            - generic [ref=e311] [cursor=pointer]: "9"
+                          - gridcell "Sat Jan 10 2026" [ref=e312] [cursor=pointer]:
+                            - generic [ref=e313] [cursor=pointer]: "10"
+                        - row "Sun Jan 11 2026 Mon Jan 12 2026 Tue Jan 13 2026 Wed Jan 14 2026 Thu Jan 15 2026 Fri Jan 16 2026 Sat Jan 17 2026" [ref=e314]:
+                          - gridcell "Sun Jan 11 2026" [ref=e315] [cursor=pointer]:
+                            - generic [ref=e316] [cursor=pointer]: "11"
+                          - gridcell "Mon Jan 12 2026" [ref=e317] [cursor=pointer]:
+                            - generic [ref=e318] [cursor=pointer]: "12"
+                          - gridcell "Tue Jan 13 2026" [ref=e319] [cursor=pointer]:
+                            - generic [ref=e320] [cursor=pointer]: "13"
+                          - gridcell "Wed Jan 14 2026" [ref=e321] [cursor=pointer]:
+                            - generic [ref=e322] [cursor=pointer]: "14"
+                          - gridcell "Thu Jan 15 2026" [ref=e323] [cursor=pointer]:
+                            - generic [ref=e324] [cursor=pointer]: "15"
+                          - gridcell "Fri Jan 16 2026" [ref=e325] [cursor=pointer]:
+                            - generic [ref=e326] [cursor=pointer]: "16"
+                          - gridcell "Sat Jan 17 2026" [ref=e327] [cursor=pointer]:
+                            - generic [ref=e328] [cursor=pointer]: "17"
+                        - row "Sun Jan 18 2026 Mon Jan 19 2026 Tue Jan 20 2026 Wed Jan 21 2026 Thu Jan 22 2026 Fri Jan 23 2026 Sat Jan 24 2026" [ref=e329]:
+                          - gridcell "Sun Jan 18 2026" [ref=e330] [cursor=pointer]:
+                            - generic [ref=e331] [cursor=pointer]: "18"
+                          - gridcell "Mon Jan 19 2026" [ref=e332] [cursor=pointer]:
+                            - generic [ref=e333] [cursor=pointer]: "19"
+                          - gridcell "Tue Jan 20 2026" [ref=e334] [cursor=pointer]:
+                            - generic [ref=e335] [cursor=pointer]: "20"
+                          - gridcell "Wed Jan 21 2026" [ref=e336] [cursor=pointer]:
+                            - generic [ref=e337] [cursor=pointer]: "21"
+                          - gridcell "Thu Jan 22 2026" [ref=e338] [cursor=pointer]:
+                            - generic [ref=e339] [cursor=pointer]: "22"
+                          - gridcell "Fri Jan 23 2026" [ref=e340] [cursor=pointer]:
+                            - generic [ref=e341] [cursor=pointer]: "23"
+                          - gridcell "Sat Jan 24 2026" [ref=e342] [cursor=pointer]:
+                            - generic [ref=e343] [cursor=pointer]: "24"
+                        - row "Sun Jan 25 2026 Mon Jan 26 2026 Tue Jan 27 2026 Wed Jan 28 2026 Thu Jan 29 2026 Fri Jan 30 2026 Sat Jan 31 2026" [ref=e344]:
+                          - gridcell "Sun Jan 25 2026" [ref=e345] [cursor=pointer]:
+                            - generic [ref=e346] [cursor=pointer]: "25"
+                          - gridcell "Mon Jan 26 2026" [ref=e347] [cursor=pointer]:
+                            - generic [ref=e348] [cursor=pointer]: "26"
+                          - gridcell "Tue Jan 27 2026" [ref=e349] [cursor=pointer]:
+                            - generic [ref=e350] [cursor=pointer]: "27"
+                          - gridcell "Wed Jan 28 2026" [ref=e351] [cursor=pointer]:
+                            - generic [ref=e352] [cursor=pointer]: "28"
+                          - gridcell "Thu Jan 29 2026" [ref=e353] [cursor=pointer]:
+                            - generic [ref=e354] [cursor=pointer]: "29"
+                          - gridcell "Fri Jan 30 2026" [ref=e355] [cursor=pointer]:
+                            - generic [ref=e356] [cursor=pointer]: "30"
+                          - gridcell "Sat Jan 31 2026" [ref=e357] [cursor=pointer]:
+                            - generic [ref=e358] [cursor=pointer]: "31"
+            - generic [ref=e361]:
+              - generic [ref=e362]: Check-Out
+              - textbox "Check-Out 15 Dec'25 Monday" [ref=e363]
+              - paragraph [ref=e364]:
+                - generic [ref=e365]: "15"
+                - generic [ref=e366]: Dec
+                - generic [ref=e367]: "'25"
+              - paragraph [ref=e368]: Monday
+            - generic [ref=e370]:
+              - generic [ref=e371]: Rooms & Guests
+              - textbox "Rooms & Guests 1 Rooms 2Adults" [ref=e372] [cursor=pointer]
+              - paragraph [ref=e373]:
+                - generic [ref=e374]:
+                  - generic [ref=e375]: "1"
+                  - generic [ref=e376]: Rooms
+                  - generic [ref=e377]: "2"
+                  - generic [ref=e378]: Adults
+            - generic [ref=e380]:
+              - generic [ref=e381]: Price per Night
+              - textbox "Price per Night ₹0-₹1500, ₹1500-₹2500,..." [ref=e382] [cursor=pointer]
+              - paragraph [ref=e384]: ₹0-₹1500, ₹1500-₹2500,...
+          - generic [ref=e388]:
+            - generic [ref=e389]: "Trending Searches:"
+            - list [ref=e390]:
+              - listitem [ref=e391]:
+                - paragraph [ref=e393] [cursor=pointer]: Singapore, Singapore
+              - listitem [ref=e394]:
+                - paragraph [ref=e396] [cursor=pointer]: New York, United States
+              - listitem [ref=e397]:
+                - paragraph [ref=e399] [cursor=pointer]: Mumbai, India
+          - paragraph [ref=e400]:
+            - button "Search" [ref=e401] [cursor=pointer]
+      - main [ref=e403]:
+        - main [ref=e404]:
+          - generic [ref=e405]:
+            - generic [ref=e406]:
+              - heading "Offers" [level=2] [ref=e407]:
+                - generic [ref=e408]: Offers
+              - list [ref=e410]:
+                - listitem [ref=e411]:
+                  - generic [ref=e413] [cursor=pointer]: Hotels
+                - listitem [ref=e414]:
+                  - generic [ref=e416] [cursor=pointer]: All Offers
+                - listitem [ref=e417]:
+                  - generic [ref=e419] [cursor=pointer]: Flights
+                - listitem [ref=e420]:
+                  - generic [ref=e422] [cursor=pointer]: Holidays
+                - listitem [ref=e423]:
+                  - generic [ref=e425] [cursor=pointer]: Trains
+                - listitem [ref=e426]:
+                  - generic [ref=e428] [cursor=pointer]: Cabs
+                - listitem [ref=e429]:
+                  - generic [ref=e431] [cursor=pointer]: Bank Offers
+              - generic [ref=e432] [cursor=pointer]: View All
+            - generic [ref=e435]:
+              - button "Previous" [ref=e436] [cursor=pointer]
+              - generic [ref=e438]:
+                - generic [ref=e439]:
+                  - generic [ref=e442] [cursor=pointer]:
+                    - generic [ref=e446] [cursor=pointer]:
+                      - paragraph [ref=e448] [cursor=pointer]:
+                        - generic [ref=e449] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e450] [cursor=pointer]: "FOR YOUR YEAR-END TRIPS:"
+                      - paragraph [ref=e452] [cursor=pointer]: Grab Up to 45% OFF* on flights, hotels, packages, buses, trains, cabs & more
+                    - generic [ref=e455] [cursor=pointer]: BOOK NOW
+                  - generic [ref=e458] [cursor=pointer]:
+                    - generic [ref=e462] [cursor=pointer]:
+                      - paragraph [ref=e464] [cursor=pointer]:
+                        - generic [ref=e465] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e466] [cursor=pointer]: Grab Up to 45% OFF*
+                      - paragraph [ref=e468] [cursor=pointer]: on hotels in India
+                    - generic [ref=e471] [cursor=pointer]: BOOK NOW
+                - generic [ref=e472]:
+                  - generic [ref=e475] [cursor=pointer]:
+                    - generic [ref=e479] [cursor=pointer]:
+                      - paragraph [ref=e481] [cursor=pointer]:
+                        - generic [ref=e482] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e483] [cursor=pointer]: Grab Up to 40% OFF*
+                      - paragraph [ref=e485] [cursor=pointer]: on international hotels
+                    - generic [ref=e488] [cursor=pointer]: BOOK NOW
+                  - generic [ref=e491] [cursor=pointer]:
+                    - generic [ref=e495] [cursor=pointer]:
+                      - paragraph [ref=e497] [cursor=pointer]:
+                        - generic [ref=e498] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e499] [cursor=pointer]: Grab Up to 45% OFF*
+                      - paragraph [ref=e501] [cursor=pointer]: on Villas & Homestays in India
+                    - generic [ref=e504] [cursor=pointer]: BOOK NOW
+                - generic [ref=e505]:
+                  - generic [ref=e508] [cursor=pointer]:
+                    - generic [ref=e512] [cursor=pointer]:
+                      - paragraph [ref=e514] [cursor=pointer]:
+                        - generic [ref=e515] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e516] [cursor=pointer]: "MAKE YOUR WEEKEND GETAWAYS UNFORGETTABLE:"
+                      - paragraph [ref=e518] [cursor=pointer]: Book Bloom Hotels with Free* Breakfast + room upgrades for weekend stays.
+                    - generic [ref=e521] [cursor=pointer]: BOOK NOW
+                  - generic [ref=e524] [cursor=pointer]:
+                    - generic [ref=e528] [cursor=pointer]:
+                      - paragraph [ref=e530] [cursor=pointer]:
+                        - generic [ref=e531] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e532] [cursor=pointer]: "Memorable Stays at the Taj:"
+                      - paragraph [ref=e534] [cursor=pointer]: FLAT 7% Savings* on Breakfast-inclusive Stays exclusively for MMTBLACK members.
+                    - generic [ref=e537] [cursor=pointer]: BOOK NOW
+                - generic [ref=e538]:
+                  - generic [ref=e541] [cursor=pointer]:
+                    - generic [ref=e545] [cursor=pointer]:
+                      - paragraph [ref=e547] [cursor=pointer]:
+                        - generic [ref=e548] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e549] [cursor=pointer]: Up to 25% OFF* + Additional Savings on EMI
+                      - paragraph [ref=e551] [cursor=pointer]: for flights, hotels, holiday packages.
+                    - generic [ref=e554] [cursor=pointer]: View Details
+                  - generic [ref=e557] [cursor=pointer]:
+                    - generic [ref=e561] [cursor=pointer]:
+                      - paragraph [ref=e563] [cursor=pointer]:
+                        - generic [ref=e564] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e565] [cursor=pointer]: "LUXURY UPGRADE ON YOUR GETAWAYS:"
+                      - paragraph [ref=e567] [cursor=pointer]: Book The Leela Palaces, Hotels and Resorts with ₹2000 hotel credits per stay
+                    - generic [ref=e570] [cursor=pointer]: BOOK NOW
+                - generic [ref=e571]:
+                  - generic [ref=e574] [cursor=pointer]:
+                    - generic [ref=e578] [cursor=pointer]:
+                      - paragraph [ref=e580] [cursor=pointer]:
+                        - generic [ref=e581] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e582] [cursor=pointer]: "Big Savings on Your Next Trip:"
+                      - paragraph [ref=e584] [cursor=pointer]: Grab Up to 15% OFF* on Flights and hotels.
+                    - generic [ref=e585] [cursor=pointer]:
+                      - generic [ref=e586] [cursor=pointer]: Expires 31 Dec 25
+                      - generic [ref=e588] [cursor=pointer]: View Details
+                  - generic [ref=e591] [cursor=pointer]:
+                    - generic [ref=e595] [cursor=pointer]:
+                      - paragraph [ref=e597] [cursor=pointer]:
+                        - generic [ref=e598] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e599] [cursor=pointer]: Grab Up to 35% OFF* + Interest-FREE* EMI
+                      - paragraph [ref=e601] [cursor=pointer]: on domestic & international flight, stays and holiday packages!
+                    - generic [ref=e604] [cursor=pointer]: Book Now
+                - generic [ref=e605]:
+                  - generic [ref=e608] [cursor=pointer]:
+                    - generic [ref=e612] [cursor=pointer]:
+                      - paragraph [ref=e614] [cursor=pointer]:
+                        - generic [ref=e615] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e616] [cursor=pointer]: Up to 25% OFF* + INTEREST-FREE* EMI
+                      - paragraph [ref=e618] [cursor=pointer]: on flights, hotels & holiday packages.
+                    - generic [ref=e621] [cursor=pointer]: View Details
+                  - generic [ref=e624] [cursor=pointer]:
+                    - generic [ref=e628] [cursor=pointer]:
+                      - paragraph [ref=e630] [cursor=pointer]:
+                        - generic [ref=e631] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e632] [cursor=pointer]: Travel Across the Country with Up to 15% OFF*
+                      - paragraph [ref=e634] [cursor=pointer]: on Domestic Flights & Hotels.
+                    - generic [ref=e637] [cursor=pointer]: Book Now
+                - generic [ref=e638]:
+                  - generic [ref=e641] [cursor=pointer]:
+                    - generic [ref=e645] [cursor=pointer]:
+                      - paragraph [ref=e647] [cursor=pointer]:
+                        - generic [ref=e648] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e649] [cursor=pointer]: "PERFECT STAYS FOR EVERY YOU:"
+                      - paragraph [ref=e651] [cursor=pointer]: Pick from 45+ Hotel Brands by Accor at over 5,700 destinations
+                    - generic [ref=e654] [cursor=pointer]: BOOK NOW
+                  - generic [ref=e657] [cursor=pointer]:
+                    - generic [ref=e661] [cursor=pointer]:
+                      - paragraph [ref=e663] [cursor=pointer]:
+                        - generic [ref=e664] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e665] [cursor=pointer]: "Save Big and Travel Smart:"
+                      - paragraph [ref=e667] [cursor=pointer]: Grab Up to 20% OFF* on Flights, Hotels and Buses.
+                    - generic [ref=e668] [cursor=pointer]:
+                      - generic [ref=e669] [cursor=pointer]: Offer ends in 01h:17m
+                      - generic [ref=e671] [cursor=pointer]: View Details
+                - generic [ref=e672]:
+                  - generic [ref=e675] [cursor=pointer]:
+                    - generic [ref=e679] [cursor=pointer]:
+                      - paragraph [ref=e681] [cursor=pointer]:
+                        - generic [ref=e682] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e683] [cursor=pointer]: Get Up to 35% OFF* + Interest-free EMI
+                      - paragraph [ref=e685] [cursor=pointer]: on flights, hotels & holiday packages for your next refreshing break.
+                    - generic [ref=e688] [cursor=pointer]: Book Now
+                  - generic [ref=e691] [cursor=pointer]:
+                    - generic [ref=e695] [cursor=pointer]:
+                      - paragraph [ref=e697] [cursor=pointer]:
+                        - generic [ref=e698] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e699] [cursor=pointer]: "For Worry-free Travel: Grab Up to 30% OFF*"
+                      - paragraph [ref=e701] [cursor=pointer]: + 3- & 6-months interest-free EMI on flights, stays and holiday packages!
+                    - generic [ref=e704] [cursor=pointer]: Book Now
+                - generic [ref=e705]:
+                  - generic [ref=e708] [cursor=pointer]:
+                    - generic [ref=e712] [cursor=pointer]:
+                      - paragraph [ref=e714] [cursor=pointer]:
+                        - generic [ref=e715] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e716] [cursor=pointer]: FLAT 15% OFF*
+                      - paragraph [ref=e718] [cursor=pointer]: on International Hotels!
+                    - generic [ref=e721] [cursor=pointer]: Book Now
+                  - generic [ref=e724] [cursor=pointer]:
+                    - generic [ref=e728] [cursor=pointer]:
+                      - paragraph [ref=e730] [cursor=pointer]:
+                        - generic [ref=e731] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e732] [cursor=pointer]: "WITH VISA SIGNATURE CREDIT CARDS:"
+                      - paragraph [ref=e734] [cursor=pointer]: Enjoy Exclusive Benefits
+                    - generic [ref=e736] [cursor=pointer]:
+                      - generic [ref=e737] [cursor=pointer]: "Code: VISASIGNATURE"
+                      - generic [ref=e738] [cursor=pointer]: View Details
+                - generic [ref=e739]:
+                  - generic [ref=e742] [cursor=pointer]:
+                    - generic [ref=e746] [cursor=pointer]:
+                      - paragraph [ref=e748] [cursor=pointer]:
+                        - generic [ref=e749] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e750] [cursor=pointer]: Save Big on Festive Getaways
+                      - paragraph [ref=e752] [cursor=pointer]: with Up to 15% OFF* on Flights, Hotels, Buses & Cabs.
+                    - generic [ref=e755] [cursor=pointer]: View Details
+                  - generic [ref=e758] [cursor=pointer]:
+                    - generic [ref=e762] [cursor=pointer]:
+                      - paragraph [ref=e764] [cursor=pointer]:
+                        - generic [ref=e765] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e766] [cursor=pointer]: FLAT 15% OFF*
+                      - paragraph [ref=e768] [cursor=pointer]: Private Villas & Homestays with up to 30% OFF* on your stay
+                    - generic [ref=e771] [cursor=pointer]: Book Now
+                - generic [ref=e772]:
+                  - generic [ref=e775] [cursor=pointer]:
+                    - generic [ref=e779] [cursor=pointer]:
+                      - paragraph [ref=e781] [cursor=pointer]:
+                        - generic [ref=e782] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e783] [cursor=pointer]: Up to 15% OFF*
+                      - paragraph [ref=e785] [cursor=pointer]: on Hotels & Holidays.
+                    - generic [ref=e788] [cursor=pointer]: Book Now
+                  - generic [ref=e791] [cursor=pointer]:
+                    - generic [ref=e795] [cursor=pointer]:
+                      - paragraph [ref=e797] [cursor=pointer]:
+                        - generic [ref=e798] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e799] [cursor=pointer]: Apply for MakeMyTrip ICICI Bank Credit Card Now.
+                      - paragraph [ref=e801] [cursor=pointer]: Enjoy 6%* extra savings, every time you travel.
+                    - generic [ref=e804] [cursor=pointer]: Book Now
+                - generic [ref=e805]:
+                  - generic [ref=e808] [cursor=pointer]:
+                    - generic [ref=e812] [cursor=pointer]:
+                      - paragraph [ref=e814] [cursor=pointer]:
+                        - generic [ref=e815] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e816] [cursor=pointer]: "FOR YOUR YEAR-END GETAWAYS:"
+                      - paragraph [ref=e818] [cursor=pointer]: Book Stays Starting @ ₹2025* at Alivaa Hotels & Resorts
+                    - generic [ref=e821] [cursor=pointer]: BOOK NOW
+                  - generic [ref=e824] [cursor=pointer]:
+                    - generic [ref=e828] [cursor=pointer]:
+                      - paragraph [ref=e830] [cursor=pointer]:
+                        - generic [ref=e831] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e832] [cursor=pointer]: Save BIG on Stays with FLAT 15% OFF*
+                      - paragraph [ref=e834] [cursor=pointer]: on Domestic & International Hotels.
+                    - generic [ref=e837] [cursor=pointer]: View Details
+                - generic [ref=e838]:
+                  - generic [ref=e841] [cursor=pointer]:
+                    - generic [ref=e845] [cursor=pointer]:
+                      - paragraph [ref=e847] [cursor=pointer]:
+                        - generic [ref=e848] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e849] [cursor=pointer]: Grab upto 15% OFF* on International Hotels
+                      - paragraph [ref=e851] [cursor=pointer]: and book a comfy stay with big savings!
+                    - generic [ref=e854] [cursor=pointer]: View Details
+                  - generic [ref=e857] [cursor=pointer]:
+                    - generic [ref=e861] [cursor=pointer]:
+                      - paragraph [ref=e863] [cursor=pointer]:
+                        - generic [ref=e864] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e865] [cursor=pointer]: Grab Up to 35% OFF* on
+                      - paragraph [ref=e867] [cursor=pointer]: domestic + international flights, hotels & holiday packages for a memorable trip!
+                    - generic [ref=e870] [cursor=pointer]: View Details
+                - generic [ref=e871]:
+                  - generic [ref=e874] [cursor=pointer]:
+                    - generic [ref=e878] [cursor=pointer]:
+                      - paragraph [ref=e880] [cursor=pointer]:
+                        - generic [ref=e881] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e882] [cursor=pointer]: Avail Interest FREE* EMI + Up to 15% OFF*
+                      - paragraph [ref=e884] [cursor=pointer]: on flights, stays & holiday packages for your trips in India & abroad!
+                    - generic [ref=e887] [cursor=pointer]: Book Now
+                  - generic [ref=e890] [cursor=pointer]:
+                    - generic [ref=e894] [cursor=pointer]:
+                      - paragraph [ref=e896] [cursor=pointer]:
+                        - generic [ref=e897] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e898] [cursor=pointer]: "EPIC Deals Await You:"
+                      - paragraph [ref=e900] [cursor=pointer]: Grab Up to 15% OFF* on Flights & Hotels.
+                    - generic [ref=e903] [cursor=pointer]: View Details
+                - generic [ref=e904]:
+                  - generic [ref=e907] [cursor=pointer]:
+                    - generic [ref=e911] [cursor=pointer]:
+                      - paragraph [ref=e913] [cursor=pointer]:
+                        - generic [ref=e914] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e915] [cursor=pointer]: Up to 10% OFF* on flights & stays
+                      - paragraph [ref=e917] [cursor=pointer]: Exclusive Offer* on MakeMyTrip ICICI Bank Credit Card
+                    - generic [ref=e920] [cursor=pointer]: BOOK NOW
+                  - generic [ref=e923] [cursor=pointer]:
+                    - generic [ref=e927] [cursor=pointer]:
+                      - paragraph [ref=e929] [cursor=pointer]:
+                        - generic [ref=e930] [cursor=pointer]: T&C's Apply
+                      - paragraph [ref=e931] [cursor=pointer]: Exclusive Offer* on MakeMyTrip ICICI Bank Credit C...
+                      - paragraph [ref=e933] [cursor=pointer]: Up to 15% OFF* on flights & stays
+                    - generic [ref=e936] [cursor=pointer]: BOOK NOW
+              - button "Next" [ref=e937] [cursor=pointer]
+          - generic [ref=e938] [cursor=pointer]:
+            - generic [ref=e939] [cursor=pointer]:
+              - paragraph [ref=e940] [cursor=pointer]: INTRODUCING
+              - heading "MMT Luxe Selections" [level=3] [ref=e941] [cursor=pointer]
+            - list [ref=e942] [cursor=pointer]:
+              - listitem [ref=e943] [cursor=pointer]:
+                - generic [ref=e944] [cursor=pointer]:
+                  - img "Luxe properties in India" [ref=e946] [cursor=pointer]
+                  - generic [ref=e947] [cursor=pointer]:
+                    - paragraph [ref=e948] [cursor=pointer]: Luxe properties in India
+                    - paragraph [ref=e949] [cursor=pointer]: Explore by Luxury brands, themes & top picks
+              - listitem [ref=e950] [cursor=pointer]:
+                - generic [ref=e951] [cursor=pointer]:
+                  - img "Luxe Villas" [ref=e953] [cursor=pointer]
+                  - generic [ref=e954] [cursor=pointer]:
+                    - paragraph [ref=e955] [cursor=pointer]: Luxe Villas
+                    - paragraph [ref=e956] [cursor=pointer]: Premium Villas with Superlative Experience
+              - listitem [ref=e957] [cursor=pointer]:
+                - generic [ref=e958] [cursor=pointer]:
+                  - img "Luxe International" [ref=e960] [cursor=pointer]
+                  - generic [ref=e961] [cursor=pointer]:
+                    - paragraph [ref=e962] [cursor=pointer]: Luxe International
+                    - paragraph [ref=e963] [cursor=pointer]: Dubai, Maldives, Thailand & More
+          - generic [ref=e968] [cursor=pointer]:
+            - img [ref=e969] [cursor=pointer]
+            - img [ref=e971] [cursor=pointer]
+          - generic [ref=e972]:
+            - paragraph [ref=e974]: Flagship Hotel Stores on MakeMyTrip
+            - list [ref=e976]:
+              - generic [ref=e979] [cursor=pointer]: Hong Kong Disneyland Resort Hotels
+              - generic [ref=e982] [cursor=pointer]: Timbertales Luxury Resort
+              - generic [ref=e985] [cursor=pointer]: Kingston Hotels
+          - generic [ref=e987]:
+            - generic [ref=e988]:
+              - generic [ref=e991]:
+                - heading "Download App Now !" [level=3] [ref=e992]
+                - paragraph [ref=e993]:
+                  - text: Use code
+                  - generic [ref=e994]: WELCOMEMMT
+                  - text: and get Up to
+                  - generic [ref=e995]: Rs.5000 OFF
+                  - text: on your first domestic hotel booking
+              - generic [ref=e997]:
+                - paragraph [ref=e999]:
+                  - img [ref=e1002]
+                  - generic [ref=e1003]: +91 —
+                - textbox "Enter Mobile number" [ref=e1004]
+                - button "GET APP LINK" [ref=e1005] [cursor=pointer]
+            - img "QR Scanner" [ref=e1014]
+          - generic [ref=e1016]:
+            - generic [ref=e1018]:
+              - paragraph [ref=e1019]:
+                - paragraph [ref=e1020]: Goa
+              - paragraph [ref=e1021]:
+                - paragraph [ref=e1022]:
+                  - link "Hotels," [ref=e1023] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/goa-hotels.html
+                    - text: Hotels,
+                  - link "Budget Hotels," [ref=e1024] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/budget-hotels-in-goa.html
+                    - generic [ref=e1025] [cursor=pointer]: Budget Hotels,
+                  - link "Resorts," [ref=e1026] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/p-resorts-in-goa.html
+                    - generic [ref=e1027] [cursor=pointer]: Resorts,
+                  - link "Best Hotels," [ref=e1028] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/five_star-hotels-goa.html
+                    - text: Best Hotels,
+                  - link "North Goa," [ref=e1029] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/hotels-in-north_goa-goa.html
+                    - text: North Goa,
+                  - link "Villas" [ref=e1030] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/p-villas-in-goa.html
+                    - text: Villas
+            - generic [ref=e1032]:
+              - paragraph [ref=e1033]:
+                - paragraph [ref=e1034]: Delhi
+              - paragraph [ref=e1035]:
+                - paragraph [ref=e1036]:
+                  - link "Hotels," [ref=e1037] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/delhi-hotels.html
+                    - text: Hotels,
+                  - link "Budget Hotels," [ref=e1038] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/budget-hotels-in-delhi.html
+                    - generic [ref=e1039] [cursor=pointer]: Budget Hotels,
+                  - link "Resorts," [ref=e1040] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/p-resorts-in-delhi.html
+                    - generic [ref=e1041] [cursor=pointer]: Resorts,
+                  - link "Best Hotels," [ref=e1042] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/five_star-hotels-delhi.html
+                    - text: Best Hotels,
+                  - link "Near IGI Airport" [ref=e1043] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/hotels-in-near_igi_airport-delhi.html
+                    - text: Near IGI Airport
+            - generic [ref=e1045]:
+              - paragraph [ref=e1046]:
+                - paragraph [ref=e1047]: Bangalore
+              - paragraph [ref=e1048]:
+                - paragraph [ref=e1049]:
+                  - link "Hotels," [ref=e1050] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/bangalore-hotels.html
+                    - text: Hotels,
+                  - link "Budget Hotels," [ref=e1051] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/budget-hotels-in-bangalore.html
+                    - generic [ref=e1052] [cursor=pointer]: Budget Hotels,
+                  - link "Resorts," [ref=e1053] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/p-resorts-in-bangalore.html
+                    - generic [ref=e1054] [cursor=pointer]: Resorts,
+                  - link "Near Airport," [ref=e1055] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/bangalore-hotels-near-kempegowda_airport.html
+                    - text: Near Airport,
+                  - link "Guhantara Resort" [ref=e1056] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/guhantara_an_under_ground_resort-details-bangalore.html
+                    - text: Guhantara Resort
+            - generic [ref=e1058]:
+              - paragraph [ref=e1059]:
+                - paragraph [ref=e1060]: Ooty
+              - paragraph [ref=e1061]:
+                - paragraph [ref=e1062]:
+                  - link "Hotels," [ref=e1063] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/ooty-hotels.html
+                    - text: Hotels,
+                  - link "Resorts," [ref=e1064] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/p-resorts-in-ooty.html
+                    - generic [ref=e1065] [cursor=pointer]: Resorts,
+                  - link "Cottges," [ref=e1066] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/p-cottages-in-ooty.html
+                    - generic [ref=e1067] [cursor=pointer]: Cottges,
+                  - link "Budget Hotels," [ref=e1068] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/budget-hotels-in-ooty.html
+                    - text: Budget Hotels,
+                  - link "Homestay" [ref=e1069] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/p-homestays-in-ooty.html
+                    - text: Homestay
+            - generic [ref=e1071]:
+              - paragraph [ref=e1072]:
+                - paragraph [ref=e1073]: Mumbai
+              - paragraph [ref=e1074]:
+                - paragraph [ref=e1075]:
+                  - link "Hotels," [ref=e1076] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/mumbai-hotels.html
+                    - text: Hotels,
+                  - link "Budget Hotels," [ref=e1077] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/budget-hotels-in-mumbai.html
+                    - generic [ref=e1078] [cursor=pointer]: Budget Hotels,
+                  - link "Resorts," [ref=e1079] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/p-resorts-in-mumbai.html
+                    - generic [ref=e1080] [cursor=pointer]: Resorts,
+                  - link "Couple Hotels," [ref=e1081] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/couple-hotels-in-mumbai.html
+                    - text: Couple Hotels,
+                  - link "Near Mumbai Airport" [ref=e1082] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/hotels-in-mumbai_airport-mumbai.html
+                    - text: Near Mumbai Airport
+            - generic [ref=e1084]:
+              - paragraph [ref=e1085]:
+                - paragraph [ref=e1086]: Shimla
+              - paragraph [ref=e1087]:
+                - paragraph [ref=e1088]:
+                  - link "Hotels," [ref=e1089] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/shimla-hotels.html
+                    - text: Hotels,
+                  - link "Budget Hotels," [ref=e1090] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/budget-hotels-in-shimla.html
+                    - generic [ref=e1091] [cursor=pointer]: Budget Hotels,
+                  - link "Best Hotels," [ref=e1092] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/five_star-hotels-shimla.html
+                    - generic [ref=e1093] [cursor=pointer]: Best Hotels,
+                  - link "Resorts," [ref=e1094] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/p-resorts-in-shimla.html
+                    - text: Resorts,
+                  - link "Near Mall Road" [ref=e1095] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/hotels-in-mall_road-shimla.html
+                    - text: Near Mall Road
+            - generic [ref=e1097]:
+              - paragraph [ref=e1098]:
+                - paragraph [ref=e1099]: Jaipur
+              - paragraph [ref=e1100]:
+                - paragraph [ref=e1101]:
+                  - link "Hotels," [ref=e1102] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/jaipur-hotels.html
+                    - text: Hotels,
+                  - link "Resorts," [ref=e1103] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/p-resorts-in-jaipur.html
+                    - generic [ref=e1104] [cursor=pointer]: Resorts,
+                  - link "Budget Hotels," [ref=e1105] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/budget-hotels-in-jaipur.html
+                    - generic [ref=e1106] [cursor=pointer]: Budget Hotels,
+                  - link "Best Hotels," [ref=e1107] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/five_star-hotels-jaipur.html
+                    - text: Best Hotels,
+                  - link "Near Railway Station" [ref=e1108] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/jaipur-hotels-near-jaipur_railway_station.html
+                    - text: Near Railway Station
+            - generic [ref=e1110]:
+              - paragraph [ref=e1111]:
+                - paragraph [ref=e1112]: Manali
+              - paragraph [ref=e1113]:
+                - paragraph [ref=e1114]:
+                  - link "Hotels," [ref=e1115] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/manali-hotels.html
+                    - text: Hotels,
+                  - link "Resorts," [ref=e1116] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/p-resorts-in-manali.html
+                    - generic [ref=e1117] [cursor=pointer]: Resorts,
+                  - link "Budget Hotels," [ref=e1118] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/budget-hotels-in-manali.html
+                    - generic [ref=e1119] [cursor=pointer]: Budget Hotels,
+                  - link "Best Hotels," [ref=e1120] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/five_star-hotels-manali.html
+                    - text: Best Hotels,
+                  - link "Near Mall Road" [ref=e1121] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/hotels-in-mall_road-manali.html
+                    - text: Near Mall Road
+            - generic [ref=e1123]:
+              - paragraph [ref=e1124]:
+                - paragraph [ref=e1125]: Dubai
+              - paragraph [ref=e1126]:
+                - paragraph [ref=e1127]:
+                  - link "Hotels," [ref=e1128] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/united_arab_emirates/dubai-hotels/
+                    - text: Hotels,
+                  - link "Budget Hotels," [ref=e1129] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/united_arab_emirates/dubai-hotels/budget-hotels.html
+                    - generic [ref=e1130] [cursor=pointer]: Budget Hotels,
+                  - link "5 Star Hotels," [ref=e1131] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/united_arab_emirates/dubai-hotels/five_star-hotels.html
+                    - generic [ref=e1132] [cursor=pointer]: 5 Star Hotels,
+                  - link "Apart-Hotels," [ref=e1133] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/united_arab_emirates/apartments-in-dubai-p/
+                    - text: Apart-Hotels,
+                  - link "Homestays" [ref=e1134] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/united_arab_emirates/homestays-in-dubai-p/
+                    - text: Homestays
+            - generic [ref=e1136]:
+              - paragraph [ref=e1137]:
+                - paragraph [ref=e1138]: Singapore
+              - paragraph [ref=e1139]:
+                - paragraph [ref=e1140]:
+                  - link "Hotels," [ref=e1141] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/singapore/singapore-hotels/
+                    - text: Hotels,
+                  - link "5 Star Hotels," [ref=e1142] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/singapore/singapore-hotels/five_star-hotels.html
+                    - generic [ref=e1143] [cursor=pointer]: 5 Star Hotels,
+                  - link "Little India," [ref=e1144] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/singapore/singapore-hotels/little_india-hotels.html
+                    - generic [ref=e1145] [cursor=pointer]: Little India,
+                  - link "Orchard Road," [ref=e1146] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/singapore/singapore-hotels/orchard_road-hotels.html
+                    - text: Orchard Road,
+                  - link "Hostels," [ref=e1147] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/singapore/hostels-in-singapore-p/
+                    - text: Hostels,
+                  - link "Hotels in Sentosa" [ref=e1148] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/singapore/singapore-hotels/sentosa_island-hotels.html
+                    - text: Hotels in Sentosa
+            - generic [ref=e1150]:
+              - paragraph [ref=e1151]:
+                - paragraph [ref=e1152]: Bangkok
+              - paragraph [ref=e1153]:
+                - paragraph [ref=e1154]:
+                  - link "Hotels," [ref=e1155] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/thailand/bangkok-hotels/
+                    - text: Hotels,
+                  - link "3 Star Hotels," [ref=e1156] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/thailand/bangkok-hotels/three_star-hotels.html
+                    - generic [ref=e1157] [cursor=pointer]: 3 Star Hotels,
+                  - link "5 Star Hotels," [ref=e1158] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/thailand/bangkok-hotels/five_star-hotels.html
+                    - generic [ref=e1159] [cursor=pointer]: 5 Star Hotels,
+                  - link "Hostels," [ref=e1160] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/thailand/hostels-in-bangkok-p/
+                    - text: Hostels,
+                  - link "Budget Hotels," [ref=e1161] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/thailand/bangkok-hotels/budget-hotels.html
+                    - text: Budget Hotels,
+                  - link "Hotels in Sukhumvit" [ref=e1162] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international//thailand/bangkok-hotels/sukhumvit-hotels.html
+                    - text: Hotels in Sukhumvit
+            - generic [ref=e1164]:
+              - paragraph [ref=e1165]:
+                - paragraph [ref=e1166]: Pattaya
+              - paragraph [ref=e1167]:
+                - paragraph [ref=e1168]:
+                  - link "Hotels," [ref=e1169] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/thailand/pattaya-hotels/
+                    - text: Hotels,
+                  - link "Budget Hotels," [ref=e1170] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/thailand/pattaya-hotels/budget-hotels.html
+                    - generic [ref=e1171] [cursor=pointer]: Budget Hotels,
+                  - link "5 Star Hotels," [ref=e1172] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/thailand/pattaya-hotels/five_star-hotels.html
+                    - generic [ref=e1173] [cursor=pointer]: 5 Star Hotels,
+                  - link "Resorts," [ref=e1174] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/thailand/resorts-in-pattaya-p/
+                    - text: Resorts,
+                  - link "Central Pattaya," [ref=e1175] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/thailand/pattaya-hotels/central_pattaya-hotels.html
+                    - text: Central Pattaya,
+                  - link "Beachfront Properties" [ref=e1176] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/thailand/pattaya-hotels/beachfront-hotels/
+                    - text: Beachfront Properties
+            - generic [ref=e1178]:
+              - paragraph [ref=e1179]:
+                - paragraph [ref=e1180]: Phuket
+              - paragraph [ref=e1181]:
+                - paragraph [ref=e1182]:
+                  - link "Hotels," [ref=e1183] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/thailand/phuket-hotels/
+                    - text: Hotels,
+                  - link "Resorts," [ref=e1184] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/thailand/resorts-in-phuket-p/
+                    - generic [ref=e1185] [cursor=pointer]: Resorts,
+                  - link "Budget Hotels," [ref=e1186] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/thailand/phuket-hotels/budget-hotels.html
+                    - generic [ref=e1187] [cursor=pointer]: Budget Hotels,
+                  - link "Beachfront Properties" [ref=e1188] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/thailand/phuket-hotels/beachfront-hotels/
+                    - text: Beachfront Properties
+            - generic [ref=e1190]:
+              - paragraph [ref=e1191]:
+                - paragraph [ref=e1192]: Bali
+              - paragraph [ref=e1193]:
+                - paragraph [ref=e1194]:
+                  - link "Hotels," [ref=e1195] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/indonesia/bali-hotels/
+                    - text: Hotels,
+                  - link "Resorts," [ref=e1196] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/indonesia/resorts-in-bali-p/
+                    - generic [ref=e1197] [cursor=pointer]: Resorts,
+                  - link "5 Star Hotels," [ref=e1198] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/indonesia/bali-hotels/five_star-hotels.html
+                    - generic [ref=e1199] [cursor=pointer]: 5 Star Hotels,
+                  - link "Budget Hotels," [ref=e1200] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/indonesia/bali-hotels/budget-hotels.html
+                    - generic [ref=e1201] [cursor=pointer]: Budget Hotels,
+                  - link "Villas In Bali," [ref=e1202] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/indonesia/villas-in-bali-p/
+                    - text: Villas In Bali,
+                  - link "Beach-front Properties" [ref=e1203] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/indonesia/bali-hotels/beachfront-hotels/
+                    - text: Beach-front Properties
+            - generic [ref=e1205]:
+              - paragraph [ref=e1206]:
+                - paragraph [ref=e1207]: Maldives
+              - paragraph [ref=e1208]:
+                - paragraph [ref=e1209]:
+                  - link "Hotels," [ref=e1210] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/maldives/maldives-hotels/
+                    - text: Hotels,
+                  - link "3 Star Hotels," [ref=e1211] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/maldives/maldives-hotels/three_star-hotels.html
+                    - generic [ref=e1212] [cursor=pointer]: 3 Star Hotels,
+                  - link "Resorts," [ref=e1213] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/maldives/resorts-in-maldives-p/
+                    - generic [ref=e1214] [cursor=pointer]: Resorts,
+                  - link "5 Star Hotels," [ref=e1215] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/maldives/maldives-hotels/five_star-hotels.html
+                    - text: 5 Star Hotels,
+                  - link "4 Star Hotels," [ref=e1216] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/maldives/maldives-hotels/four_star-hotels.html
+                    - text: 4 Star Hotels,
+                  - link "Hotels in Male" [ref=e1217] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels-international/maldives/maldives-hotels/male_city-hotels.html
+                    - text: Hotels in Male
+            - generic [ref=e1219]:
+              - paragraph [ref=e1220]:
+                - paragraph [ref=e1221]: Others
+              - paragraph [ref=e1222]:
+                - paragraph [ref=e1223]:
+                  - link "Puri Hotels," [ref=e1224] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/puri-hotels.html
+                    - text: Puri Hotels,
+                  - link "OYO Delhi," [ref=e1225] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/oyo_rooms-delhi-chain.html
+                    - generic [ref=e1226] [cursor=pointer]: OYO Delhi,
+                  - link "Alleppey Houseboat," [ref=e1227] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/p-houseboats-in-alleppey.html
+                    - generic [ref=e1228] [cursor=pointer]: Alleppey Houseboat,
+                  - link "Mahabaleshwar Hotels" [ref=e1229] [cursor=pointer]:
+                    - /url: https://www.makemytrip.com/hotels/mahabaleshwar-hotels.html
+                    - text: Mahabaleshwar Hotels
+    - contentinfo [ref=e1230]:
+      - generic [ref=e1232]:
+        - paragraph [ref=e1233]: MakeMyTrip
+        - list [ref=e1234]:
+          - listitem [ref=e1235]:
+            - generic [ref=e1236] [cursor=pointer]: About Us
+            - text: ","
+          - listitem [ref=e1237]:
+            - generic [ref=e1238] [cursor=pointer]: Investor Relations
+            - text: ","
+          - listitem [ref=e1239]:
+            - generic [ref=e1240] [cursor=pointer]: Careers
+            - text: ","
+          - listitem [ref=e1241]:
+            - generic [ref=e1242] [cursor=pointer]: Sustainability
+            - text: ","
+          - listitem [ref=e1243]:
+            - generic [ref=e1244] [cursor=pointer]: MMT Foundation
+            - text: ","
+          - listitem [ref=e1245]:
+            - generic [ref=e1246] [cursor=pointer]: Legal Notices
+            - text: ","
+          - listitem [ref=e1247]:
+            - generic [ref=e1248] [cursor=pointer]: CSR Policy
+            - text: ","
+          - listitem [ref=e1249]:
+            - generic [ref=e1250] [cursor=pointer]: myPartner - Travel Agent Portal
+            - text: ","
+          - listitem [ref=e1251]:
+            - generic [ref=e1252] [cursor=pointer]: List your hotel
+            - text: ","
+          - listitem [ref=e1253]:
+            - generic [ref=e1254] [cursor=pointer]: Partners- Redbus
+            - text: ","
+          - listitem [ref=e1255]:
+            - generic [ref=e1256] [cursor=pointer]: Partners- Goibibo
+            - text: ","
+          - listitem [ref=e1257]:
+            - generic [ref=e1258] [cursor=pointer]: Advertise with Us
+            - text: ","
+          - listitem [ref=e1259]:
+            - generic [ref=e1260] [cursor=pointer]: Holiday-Franchise
+        - paragraph [ref=e1261]: About the Site
+        - list [ref=e1262]:
+          - listitem [ref=e1263]:
+            - generic [ref=e1264] [cursor=pointer]: Customer Support
+            - text: ","
+          - listitem [ref=e1265]:
+            - generic [ref=e1266] [cursor=pointer]: MMT Black Loyalty Program
+            - text: ","
+          - listitem [ref=e1267]:
+            - generic [ref=e1268] [cursor=pointer]: Payment Security
+            - text: ","
+          - listitem [ref=e1269]:
+            - generic [ref=e1270] [cursor=pointer]: Privacy Policy
+            - text: ","
+          - listitem [ref=e1271]:
+            - generic [ref=e1272] [cursor=pointer]: Cookie Policy
+            - text: ","
+          - listitem [ref=e1273]:
+            - generic [ref=e1274] [cursor=pointer]: User Agreement
+            - text: ","
+          - listitem [ref=e1275]:
+            - generic [ref=e1276] [cursor=pointer]: Terms of Service
+            - text: ","
+          - listitem [ref=e1277]:
+            - generic [ref=e1278] [cursor=pointer]: Franchise Offices
+            - text: ","
+          - listitem [ref=e1279]:
+            - generic [ref=e1280] [cursor=pointer]: Make A Payment
+            - text: ","
+          - listitem [ref=e1281]:
+            - generic [ref=e1282] [cursor=pointer]: Work From Home
+            - text: ","
+          - listitem [ref=e1283]:
+            - generic [ref=e1284] [cursor=pointer]: Escalation Channel
+        - paragraph [ref=e1285]: Product Offering
+        - list [ref=e1286]:
+          - listitem [ref=e1287]:
+            - generic [ref=e1288] [cursor=pointer]: Flights
+            - text: ","
+          - listitem [ref=e1289]:
+            - generic [ref=e1290] [cursor=pointer]: International Flights
+            - text: ","
+          - listitem [ref=e1291]:
+            - generic [ref=e1292] [cursor=pointer]: Charter Flights
+            - text: ","
+          - listitem [ref=e1293]:
+            - generic [ref=e1294] [cursor=pointer]: Hotels
+            - text: ","
+          - listitem [ref=e1295]:
+            - generic [ref=e1296] [cursor=pointer]: International Hotels
+            - text: ","
+          - listitem [ref=e1297]:
+            - generic [ref=e1298] [cursor=pointer]: Homestays and Villas
+            - text: ","
+          - listitem [ref=e1299]:
+            - generic [ref=e1300] [cursor=pointer]: Activities
+            - text: ","
+          - listitem [ref=e1301]:
+            - generic [ref=e1302] [cursor=pointer]: Holidays In India
+            - text: ","
+          - listitem [ref=e1303]:
+            - generic [ref=e1304] [cursor=pointer]: International Holidays
+            - text: ","
+          - listitem [ref=e1305]:
+            - generic [ref=e1306] [cursor=pointer]: Book Hotels From UAE
+            - text: ","
+          - listitem [ref=e1307]:
+            - generic [ref=e1308] [cursor=pointer]: myBiz for Corporate Travel
+            - text: ","
+          - listitem [ref=e1309]:
+            - generic [ref=e1310] [cursor=pointer]: Book Online Cabs
+            - text: ","
+          - listitem [ref=e1311]:
+            - generic [ref=e1312] [cursor=pointer]: Book Bus Tickets
+            - text: ","
+          - listitem [ref=e1313]:
+            - generic [ref=e1314] [cursor=pointer]: Book Train Tickets
+            - text: ","
+          - listitem [ref=e1315]:
+            - generic [ref=e1316] [cursor=pointer]: Cheap Tickets to India
+            - text: ","
+          - listitem [ref=e1317]:
+            - generic [ref=e1318] [cursor=pointer]: Book Flights From US
+            - text: ","
+          - listitem [ref=e1319]:
+            - generic [ref=e1320] [cursor=pointer]: Book Flights From UAE
+            - text: ","
+          - listitem [ref=e1321]:
+            - generic [ref=e1322] [cursor=pointer]: Trip Planner
+            - text: ","
+          - listitem [ref=e1323]:
+            - generic [ref=e1324] [cursor=pointer]: Forex Card
+            - text: ","
+          - listitem [ref=e1325]:
+            - generic [ref=e1326] [cursor=pointer]: Buy Foreign Currency
+            - text: ","
+          - listitem [ref=e1327]:
+            - generic [ref=e1328] [cursor=pointer]: Travel Insurance
+            - text: ","
+          - listitem [ref=e1329]:
+            - generic [ref=e1330] [cursor=pointer]: Travel Insurance for Schengen Visa
+            - text: ","
+          - listitem [ref=e1331]:
+            - generic [ref=e1332] [cursor=pointer]: Travel Insurance for Asia
+            - text: ","
+          - listitem [ref=e1333]:
+            - generic [ref=e1334] [cursor=pointer]: Travel Insurance Thailand
+            - text: ","
+          - listitem [ref=e1335]:
+            - generic [ref=e1336] [cursor=pointer]: Travel Insurance For UAE
+            - text: ","
+          - listitem [ref=e1337]:
+            - generic [ref=e1338] [cursor=pointer]: Travel Insurance For Indonesia
+            - text: ","
+          - listitem [ref=e1339]:
+            - generic [ref=e1340] [cursor=pointer]: Travel Insurance For Vietnam
+            - text: ","
+          - listitem [ref=e1341]:
+            - generic [ref=e1342] [cursor=pointer]: Travel Insurance For Europe
+            - text: ","
+          - listitem [ref=e1343]:
+            - generic [ref=e1344] [cursor=pointer]: Travel Insurance For USA
+            - text: ","
+          - listitem [ref=e1345]:
+            - generic [ref=e1346] [cursor=pointer]: Travel Insurance for Singapore
+            - text: ","
+          - listitem [ref=e1347]:
+            - generic [ref=e1348] [cursor=pointer]: Travel Insurance for Malaysia
+            - text: ","
+          - listitem [ref=e1349]:
+            - generic [ref=e1350] [cursor=pointer]: Travel Insurance for Sri Lanka
+            - text: ","
+          - listitem [ref=e1351]:
+            - generic [ref=e1352] [cursor=pointer]: Travel Insurance for United Kingdom
+            - text: ","
+          - listitem [ref=e1353]:
+            - generic [ref=e1354] [cursor=pointer]: Travel Insurance for Canada
+            - text: ","
+          - listitem [ref=e1355]:
+            - generic [ref=e1356] [cursor=pointer]: Gift Cards
+            - text: ","
+          - listitem [ref=e1357]:
+            - generic [ref=e1358] [cursor=pointer]: Gift
+            - text: ","
+          - listitem [ref=e1359]:
+            - generic [ref=e1360] [cursor=pointer]: Wedding Gift
+            - text: ","
+          - listitem [ref=e1361]:
+            - generic [ref=e1362] [cursor=pointer]: Anniversary Gift
+            - text: ","
+          - listitem [ref=e1363]:
+            - generic [ref=e1364] [cursor=pointer]: Birthday Gift
+            - text: ","
+          - listitem [ref=e1365]:
+            - generic [ref=e1366] [cursor=pointer]: Diwali Gift
+            - text: ","
+          - listitem [ref=e1367]:
+            - generic [ref=e1368] [cursor=pointer]: Valentines Gift
+            - text: ","
+          - listitem [ref=e1369]:
+            - generic [ref=e1370] [cursor=pointer]: Farewell Gift
+            - text: ","
+          - listitem [ref=e1371]:
+            - generic [ref=e1372] [cursor=pointer]: Christmas Gift
+            - text: ","
+          - listitem [ref=e1373]:
+            - generic [ref=e1374] [cursor=pointer]: New Year Gift
+            - text: ","
+          - listitem [ref=e1375]:
+            - generic [ref=e1376] [cursor=pointer]: Trip Ideas
+            - text: ","
+          - listitem [ref=e1377]:
+            - generic [ref=e1378] [cursor=pointer]: Travel Blog
+            - text: ","
+          - listitem [ref=e1379]:
+            - generic [ref=e1380] [cursor=pointer]: PNR Status
+            - text: ","
+          - listitem [ref=e1381]:
+            - generic [ref=e1382] [cursor=pointer]: MakeMyTrip Advertising Solutions
+            - text: ","
+          - listitem [ref=e1383]:
+            - generic [ref=e1384] [cursor=pointer]: One Way Cab
+            - text: ","
+          - listitem [ref=e1385]:
+            - generic [ref=e1386] [cursor=pointer]: Travel Credit Card
+        - paragraph [ref=e1387]: Top Cities
+        - list [ref=e1388]:
+          - listitem [ref=e1389]:
+            - generic [ref=e1390] [cursor=pointer]: Hotels in Thailand
+            - text: ","
+          - listitem [ref=e1391]:
+            - generic [ref=e1392] [cursor=pointer]: Hotels In Goa
+            - text: ","
+          - listitem [ref=e1393]:
+            - generic [ref=e1394] [cursor=pointer]: Hotels In Mumbai
+            - text: ","
+          - listitem [ref=e1395]:
+            - generic [ref=e1396] [cursor=pointer]: Hotels In Mahabaleshwar
+            - text: ","
+          - listitem [ref=e1397]:
+            - generic [ref=e1398] [cursor=pointer]: Hotels In Matheran
+            - text: ","
+          - listitem [ref=e1399]:
+            - generic [ref=e1400] [cursor=pointer]: Hotels In Lonavala
+            - text: ","
+          - listitem [ref=e1401]:
+            - generic [ref=e1402] [cursor=pointer]: Hotels In Delhi
+            - text: ","
+          - listitem [ref=e1403]:
+            - generic [ref=e1404] [cursor=pointer]: Hotels In Shimla
+            - text: ","
+          - listitem [ref=e1405]:
+            - generic [ref=e1406] [cursor=pointer]: Hotels In Lansdowne
+            - text: ","
+          - listitem [ref=e1407]:
+            - generic [ref=e1408] [cursor=pointer]: Hotels In Digha
+            - text: ","
+          - listitem [ref=e1409]:
+            - generic [ref=e1410] [cursor=pointer]: Hotels In Puri
+            - text: ","
+          - listitem [ref=e1411]:
+            - generic [ref=e1412] [cursor=pointer]: Hotels In Nainital
+            - text: ","
+          - listitem [ref=e1413]:
+            - generic [ref=e1414] [cursor=pointer]: Hotels In Shirdi
+            - text: ","
+          - listitem [ref=e1415]:
+            - generic [ref=e1416] [cursor=pointer]: Hotels In Bangalore
+            - text: ","
+          - listitem [ref=e1417]:
+            - generic [ref=e1418] [cursor=pointer]: Hotels In Mussoorie
+            - text: ","
+          - listitem [ref=e1419]:
+            - generic [ref=e1420] [cursor=pointer]: Hotels In Manali
+            - text: ","
+          - listitem [ref=e1421]:
+            - generic [ref=e1422] [cursor=pointer]: Hotels Near Me
+            - text: ","
+          - listitem [ref=e1423]:
+            - generic [ref=e1424] [cursor=pointer]: Cheap Hotels
+            - text: ","
+          - listitem [ref=e1425]:
+            - generic [ref=e1426] [cursor=pointer]: Hotels In Jaipur
+            - text: ","
+          - listitem [ref=e1427]:
+            - generic [ref=e1428] [cursor=pointer]: Hotels In Udaipur
+            - text: ","
+          - listitem [ref=e1429]:
+            - generic [ref=e1430] [cursor=pointer]: Hotels In Pune
+            - text: ","
+          - listitem [ref=e1431]:
+            - generic [ref=e1432] [cursor=pointer]: Hotels In Pondicherry
+            - text: ","
+          - listitem [ref=e1433]:
+            - generic [ref=e1434] [cursor=pointer]: Hotels In Ooty
+            - text: ","
+          - listitem [ref=e1435]:
+            - generic [ref=e1436] [cursor=pointer]: Hotels In Kodaikanal
+            - text: ","
+          - listitem [ref=e1437]:
+            - generic [ref=e1438] [cursor=pointer]: Hotels In Darjeeling
+            - text: ","
+          - listitem [ref=e1439]:
+            - generic [ref=e1440] [cursor=pointer]: Hotels In Chandigarh
+            - text: ","
+          - listitem [ref=e1441]:
+            - generic [ref=e1442] [cursor=pointer]: Hotels In Mount abu
+            - text: ","
+          - listitem [ref=e1443]:
+            - generic [ref=e1444] [cursor=pointer]: Hotels In Ahmedabad
+            - text: ","
+          - listitem [ref=e1445]:
+            - generic [ref=e1446] [cursor=pointer]: Hotels In Kolkata
+            - text: ","
+          - listitem [ref=e1447]:
+            - generic [ref=e1448] [cursor=pointer]: Hotels In Ranthambore
+            - text: ","
+          - listitem [ref=e1449]:
+            - generic [ref=e1450] [cursor=pointer]: Jaisalmer Hotels
+            - text: ","
+          - listitem [ref=e1451]:
+            - generic [ref=e1452] [cursor=pointer]: Mysore Hotels
+        - paragraph [ref=e1453]: States of India
+        - list [ref=e1454]:
+          - listitem [ref=e1455]:
+            - generic [ref=e1456] [cursor=pointer]: Hotels in Kerala
+            - text: ","
+          - listitem [ref=e1457]:
+            - generic [ref=e1458] [cursor=pointer]: Hotels in Punjab
+            - text: ","
+          - listitem [ref=e1459]:
+            - generic [ref=e1460] [cursor=pointer]: Hotels in Gujarat
+            - text: ","
+          - listitem [ref=e1461]:
+            - generic [ref=e1462] [cursor=pointer]: Hotels in Andhra Pradesh
+            - text: ","
+          - listitem [ref=e1463]:
+            - generic [ref=e1464] [cursor=pointer]: Hotels in Arunachal Pradesh
+            - text: ","
+          - listitem [ref=e1465]:
+            - generic [ref=e1466] [cursor=pointer]: Hotels in Assam
+            - text: ","
+          - listitem [ref=e1467]:
+            - generic [ref=e1468] [cursor=pointer]: Hotels in Bihar
+            - text: ","
+          - listitem [ref=e1469]:
+            - generic [ref=e1470] [cursor=pointer]: Hotels in Chhattisgarh
+            - text: ","
+          - listitem [ref=e1471]:
+            - generic [ref=e1472] [cursor=pointer]: Hotels in Haryana
+            - text: ","
+          - listitem [ref=e1473]:
+            - generic [ref=e1474] [cursor=pointer]: Hotels in Himachal Pradesh
+            - text: ","
+          - listitem [ref=e1475]:
+            - generic [ref=e1476] [cursor=pointer]: Hotels in Jharkhand
+            - text: ","
+          - listitem [ref=e1477]:
+            - generic [ref=e1478] [cursor=pointer]: Hotels in Karnataka
+            - text: ","
+          - listitem [ref=e1479]:
+            - generic [ref=e1480] [cursor=pointer]: Hotels in Ladakh
+            - text: ","
+          - listitem [ref=e1481]:
+            - generic [ref=e1482] [cursor=pointer]: Hotels in Madhya Pradesh
+            - text: ","
+          - listitem [ref=e1483]:
+            - generic [ref=e1484] [cursor=pointer]: Hotels in Maharashtra
+            - text: ","
+          - listitem [ref=e1485]:
+            - generic [ref=e1486] [cursor=pointer]: Hotels in Manipur
+            - text: ","
+          - listitem [ref=e1487]:
+            - generic [ref=e1488] [cursor=pointer]: Hotels in Meghalaya
+            - text: ","
+          - listitem [ref=e1489]:
+            - generic [ref=e1490] [cursor=pointer]: Hotels in Mizoram
+            - text: ","
+          - listitem [ref=e1491]:
+            - generic [ref=e1492] [cursor=pointer]: Hotels in Nagaland
+            - text: ","
+          - listitem [ref=e1493]:
+            - generic [ref=e1494] [cursor=pointer]: Hotels in Odisha
+            - text: ","
+          - listitem [ref=e1495]:
+            - generic [ref=e1496] [cursor=pointer]: Hotels in Telangana
+            - text: ","
+          - listitem [ref=e1497]:
+            - generic [ref=e1498] [cursor=pointer]: Hotels in Tripura
+            - text: ","
+          - listitem [ref=e1499]:
+            - generic [ref=e1500] [cursor=pointer]: Hotels in Rajasthan
+            - text: ","
+          - listitem [ref=e1501]:
+            - generic [ref=e1502] [cursor=pointer]: Hotels in Tamil Nadu
+            - text: ","
+          - listitem [ref=e1503]:
+            - generic [ref=e1504] [cursor=pointer]: Hotels in Uttar Pradesh
+            - text: ","
+          - listitem [ref=e1505]:
+            - generic [ref=e1506] [cursor=pointer]: Hotels in Uttarakhand
+            - text: ","
+          - listitem [ref=e1507]:
+            - generic [ref=e1508] [cursor=pointer]: Hotels in West Bengal
+        - paragraph [ref=e1509]: Top Properties
+        - list [ref=e1510]:
+          - listitem [ref=e1511]:
+            - generic [ref=e1512] [cursor=pointer]: W Goa
+            - text: ","
+          - listitem [ref=e1513]:
+            - generic [ref=e1514] [cursor=pointer]: The Leela Goa
+            - text: ","
+          - listitem [ref=e1515]:
+            - generic [ref=e1516] [cursor=pointer]: The Tamara Coorg
+            - text: ","
+          - listitem [ref=e1517]:
+            - generic [ref=e1518] [cursor=pointer]: Evolve Back Coorg
+            - text: ","
+          - listitem [ref=e1519]:
+            - generic [ref=e1520] [cursor=pointer]: Grand Hyatt Goa
+            - text: ","
+          - listitem [ref=e1521]:
+            - generic [ref=e1522] [cursor=pointer]: Taj Lake Palace Udaipur
+            - text: ","
+          - listitem [ref=e1523]:
+            - generic [ref=e1524] [cursor=pointer]: The Leela Palace Udaipur
+            - text: ","
+          - listitem [ref=e1525]:
+            - generic [ref=e1526] [cursor=pointer]: Grand Hyatt Mumbai
+            - text: ","
+          - listitem [ref=e1527]:
+            - generic [ref=e1528] [cursor=pointer]: Jw Marriott Chandigarh
+            - text: ","
+          - listitem [ref=e1529]:
+            - generic [ref=e1530] [cursor=pointer]: Alila Diwa Goa
+            - text: ","
+          - listitem [ref=e1531]:
+            - generic [ref=e1532] [cursor=pointer]: Evolve Back Hampi
+            - text: ","
+          - listitem [ref=e1533]:
+            - generic [ref=e1534] [cursor=pointer]: Evolve Back Kabini
+            - text: ","
+          - listitem [ref=e1535]:
+            - generic [ref=e1536] [cursor=pointer]: Hyatt Regency Mumbai
+            - text: ","
+          - listitem [ref=e1537]:
+            - generic [ref=e1538] [cursor=pointer]: Le Meridien Delhi
+            - text: ","
+          - listitem [ref=e1539]:
+            - generic [ref=e1540] [cursor=pointer]: Itc Grand Chola Chennai
+            - text: ","
+          - listitem [ref=e1541]:
+            - generic [ref=e1542] [cursor=pointer]: Rambagh Palace Jaipur
+            - text: ","
+          - listitem [ref=e1543]:
+            - generic [ref=e1544] [cursor=pointer]: Le Meridien Goa
+            - text: ","
+          - listitem [ref=e1545]:
+            - generic [ref=e1546] [cursor=pointer]: Taj Lands End Mumbai
+            - text: ","
+          - listitem [ref=e1547]:
+            - generic [ref=e1548] [cursor=pointer]: Jai Mahal Palace Jaipur
+            - text: ","
+          - listitem [ref=e1549]:
+            - generic [ref=e1550] [cursor=pointer]: Vythiri Resort Wayanad
+            - text: ","
+          - listitem [ref=e1551]:
+            - generic [ref=e1552] [cursor=pointer]: Red Earth Kabini
+            - text: ","
+          - listitem [ref=e1553]:
+            - generic [ref=e1554] [cursor=pointer]: Taj Mahal Tower Mumbai
+            - text: ","
+          - listitem [ref=e1555]:
+            - generic [ref=e1556] [cursor=pointer]: The Serai Bandipur
+            - text: ","
+          - listitem [ref=e1557]:
+            - generic [ref=e1558] [cursor=pointer]: Wildflower Hall Shimla
+            - text: ","
+          - listitem [ref=e1559]:
+            - generic [ref=e1560] [cursor=pointer]: Azaya Beach Resort Goa
+            - text: ","
+          - listitem [ref=e1561]:
+            - generic [ref=e1562] [cursor=pointer]: Four Seasons Hotel Mumbai
+            - text: ","
+          - listitem [ref=e1563]:
+            - generic [ref=e1564] [cursor=pointer]: Taj Fort Aguada Resort & Spa Goa
+            - text: ","
+          - listitem [ref=e1565]:
+            - generic [ref=e1566] [cursor=pointer]: Itc Maratha Mumbai
+            - text: ","
+          - listitem [ref=e1567]:
+            - generic [ref=e1568] [cursor=pointer]: Park Hyatt Chennai
+            - text: ","
+          - listitem [ref=e1569]:
+            - generic [ref=e1570] [cursor=pointer]: Sea Shell Havelock
+            - text: ","
+          - listitem [ref=e1571]:
+            - generic [ref=e1572] [cursor=pointer]: Spice Tree Munnar
+            - text: ","
+          - listitem [ref=e1573]:
+            - generic [ref=e1574] [cursor=pointer]: ITC Grand Bharat
+            - text: ","
+          - listitem [ref=e1575]:
+            - generic [ref=e1576] [cursor=pointer]: St Regis In Mumbai
+            - text: ","
+          - listitem [ref=e1577]:
+            - generic [ref=e1578] [cursor=pointer]: Chennai Leela Palace
+            - text: ","
+          - listitem [ref=e1579]:
+            - generic [ref=e1580] [cursor=pointer]: Hyatt Regency Delhi
+            - text: ","
+          - listitem [ref=e1581]:
+            - generic [ref=e1582] [cursor=pointer]: Hyatt Grand Mumbai
+            - text: ","
+          - listitem [ref=e1583]:
+            - generic [ref=e1584] [cursor=pointer]: Goa Radisson Blu
+            - text: ","
+          - listitem [ref=e1585]:
+            - generic [ref=e1586] [cursor=pointer]: Fariyas Hotel
+            - text: ","
+          - listitem [ref=e1587]:
+            - generic [ref=e1588] [cursor=pointer]: ITC Gardenia Bengaluru
+            - text: ","
+          - listitem [ref=e1589]:
+            - generic [ref=e1590] [cursor=pointer]: Kumarakom Lake Resort
+            - text: ","
+          - listitem [ref=e1591]:
+            - generic [ref=e1592] [cursor=pointer]: Taj Delhi Hotel
+            - text: ","
+          - listitem [ref=e1593]:
+            - generic [ref=e1594] [cursor=pointer]: Surajkund Vivanta
+            - text: ","
+          - listitem [ref=e1595]:
+            - generic [ref=e1596] [cursor=pointer]: JW Marriott Banglore
+            - text: ","
+          - listitem [ref=e1597]:
+            - generic [ref=e1598] [cursor=pointer]: Alila Diwa Goa
+            - text: ","
+          - listitem [ref=e1599]:
+            - generic [ref=e1600] [cursor=pointer]: Westin Goa
+            - text: ","
+          - listitem [ref=e1601]:
+            - generic [ref=e1602] [cursor=pointer]: Trident Hotel Udaipur
+            - text: ","
+          - listitem [ref=e1603]:
+            - generic [ref=e1604] [cursor=pointer]: Ritz Carlton Bangalore
+            - text: ","
+          - listitem [ref=e1605]:
+            - generic [ref=e1606] [cursor=pointer]: Taj Hotel Lucknow
+            - text: ","
+          - listitem [ref=e1607]:
+            - generic [ref=e1608] [cursor=pointer]: Leela In Kovalam
+            - text: ","
+          - listitem [ref=e1609]:
+            - generic [ref=e1610] [cursor=pointer]: Trident Hotel Jaipur
+        - paragraph [ref=e1611]: Corporate Travel
+        - list [ref=e1612]:
+          - listitem [ref=e1613]:
+            - generic [ref=e1614] [cursor=pointer]: Business Travel
+            - text: ","
+          - listitem [ref=e1615]:
+            - generic [ref=e1616] [cursor=pointer]: Corporate Travel
+            - text: ","
+          - listitem [ref=e1617]:
+            - generic [ref=e1618] [cursor=pointer]: Corporate Travel Management
+            - text: ","
+          - listitem [ref=e1619]:
+            - generic [ref=e1620] [cursor=pointer]: Corporate Travel Solution
+            - text: ","
+          - listitem [ref=e1621]:
+            - generic [ref=e1622] [cursor=pointer]: Corporate Hotel Booking
+            - text: ","
+          - listitem [ref=e1623]:
+            - generic [ref=e1624] [cursor=pointer]: Corporate Flight Booking
+            - text: ","
+          - listitem [ref=e1625]:
+            - generic [ref=e1626] [cursor=pointer]: Expense Management
+            - text: ","
+          - listitem [ref=e1627]:
+            - generic [ref=e1628] [cursor=pointer]: Corporate Expense Management
+            - text: ","
+          - listitem [ref=e1629]:
+            - generic [ref=e1630] [cursor=pointer]: GST on Hotel Rooms
+            - text: ","
+          - listitem [ref=e1631]:
+            - generic [ref=e1632] [cursor=pointer]: GST on Flight Tickets
+            - text: ","
+          - listitem [ref=e1633]:
+            - generic [ref=e1634] [cursor=pointer]: Business Travel for SME
+            - text: ","
+          - listitem [ref=e1635]:
+            - generic [ref=e1636] [cursor=pointer]: GST on International Flight Tickets
+            - text: ","
+          - listitem [ref=e1637]:
+            - generic [ref=e1638] [cursor=pointer]: GST on Bus Tickets
+            - text: ","
+          - listitem [ref=e1639]:
+            - generic [ref=e1640] [cursor=pointer]: GST on Train Tickets
+            - text: ","
+          - listitem [ref=e1641]:
+            - generic [ref=e1642] [cursor=pointer]: T&E (Travel & Expense)
+            - text: ","
+          - listitem [ref=e1643]:
+            - generic [ref=e1644] [cursor=pointer]: myBiz - Best Business Travel Platform
+            - text: ","
+          - listitem [ref=e1645]:
+            - generic [ref=e1646] [cursor=pointer]: GST Invoice for Corporate Travel
+            - text: ","
+          - listitem [ref=e1647]:
+            - generic [ref=e1648] [cursor=pointer]: myBiz for Small Business
+            - text: ","
+          - listitem [ref=e1649]:
+            - generic [ref=e1650] [cursor=pointer]: Free cancellation on International Flights
+        - paragraph [ref=e1651]: Top Homestay Cities
+        - list [ref=e1652]:
+          - listitem [ref=e1653]:
+            - generic [ref=e1654] [cursor=pointer]: Homestays In Chikmagalur
+            - text: ","
+          - listitem [ref=e1655]:
+            - generic [ref=e1656] [cursor=pointer]: Homestays In Coorg
+            - text: ","
+          - listitem [ref=e1657]:
+            - generic [ref=e1658] [cursor=pointer]: Homestays In Sakleshpur
+            - text: ","
+          - listitem [ref=e1659]:
+            - generic [ref=e1660] [cursor=pointer]: Homestays In Goa
+            - text: ","
+          - listitem [ref=e1661]:
+            - generic [ref=e1662] [cursor=pointer]: Homestays In Ooty
+            - text: ","
+          - listitem [ref=e1663]:
+            - generic [ref=e1664] [cursor=pointer]: Homestays In Darjeeling
+            - text: ","
+          - listitem [ref=e1665]:
+            - generic [ref=e1666] [cursor=pointer]: Homestays In Manali
+            - text: ","
+          - listitem [ref=e1667]:
+            - generic [ref=e1668] [cursor=pointer]: Homestays In Munnar
+            - text: ","
+          - listitem [ref=e1669]:
+            - generic [ref=e1670] [cursor=pointer]: Homestays In Wayanad
+            - text: ","
+          - listitem [ref=e1671]:
+            - generic [ref=e1672] [cursor=pointer]: Homestays In Bengaluru
+            - text: ","
+          - listitem [ref=e1673]:
+            - generic [ref=e1674] [cursor=pointer]: Homestays In Kasauli
+            - text: ","
+          - listitem [ref=e1675]:
+            - generic [ref=e1676] [cursor=pointer]: Homestays In Kodaikanal
+            - text: ","
+          - listitem [ref=e1677]:
+            - generic [ref=e1678] [cursor=pointer]: Homestays In Shimla
+            - text: ","
+          - listitem [ref=e1679]:
+            - generic [ref=e1680] [cursor=pointer]: Homestays In Mysore
+            - text: ","
+          - listitem [ref=e1681]:
+            - generic [ref=e1682] [cursor=pointer]: Homestays In Dandeli
+            - text: ","
+          - listitem [ref=e1683]:
+            - generic [ref=e1684] [cursor=pointer]: Homestays In Dehradun
+            - text: ","
+          - listitem [ref=e1685]:
+            - generic [ref=e1686] [cursor=pointer]: Homestays In Gokarna
+            - text: ","
+          - listitem [ref=e1687]:
+            - generic [ref=e1688] [cursor=pointer]: Homestays In Mussoorie
+            - text: ","
+          - listitem [ref=e1689]:
+            - generic [ref=e1690] [cursor=pointer]: Homestays In Nainital
+            - text: ","
+          - listitem [ref=e1691]:
+            - generic [ref=e1692] [cursor=pointer]: Homestays In Rishikesh
+            - text: ","
+          - listitem [ref=e1693]:
+            - generic [ref=e1694] [cursor=pointer]: Homestays In Vagamon
+            - text: ","
+          - listitem [ref=e1695]:
+            - generic [ref=e1696] [cursor=pointer]: Homestays In Alibaug
+            - text: ","
+          - listitem [ref=e1697]:
+            - generic [ref=e1698] [cursor=pointer]: Homestays In Kalimpong
+            - text: ","
+          - listitem [ref=e1699]:
+            - generic [ref=e1700] [cursor=pointer]: Homestays In Mangalore
+            - text: ","
+          - listitem [ref=e1701]:
+            - generic [ref=e1702] [cursor=pointer]: Homestays In Pondicherry
+            - text: ","
+          - listitem [ref=e1703]:
+            - generic [ref=e1704] [cursor=pointer]: Homestays In Yercaud
+            - text: ","
+          - listitem [ref=e1705]:
+            - generic [ref=e1706] [cursor=pointer]: Homestays In Coonoor
+            - text: ","
+          - listitem [ref=e1707]:
+            - generic [ref=e1708] [cursor=pointer]: Homestays In Kabini
+            - text: ","
+          - listitem [ref=e1709]:
+            - generic [ref=e1710] [cursor=pointer]: Homestays In Kasol
+            - text: ","
+          - listitem [ref=e1711]:
+            - generic [ref=e1712] [cursor=pointer]: Homestays In Kurseong
+            - text: ","
+          - listitem [ref=e1713]:
+            - generic [ref=e1714] [cursor=pointer]: Homestays In Mukteshwar
+        - paragraph [ref=e1715]: Trending Resort Cities
+        - list [ref=e1716]:
+          - listitem [ref=e1717]:
+            - generic [ref=e1718] [cursor=pointer]: Mahabaleshwar Resorts
+            - text: ","
+          - listitem [ref=e1719]:
+            - generic [ref=e1720] [cursor=pointer]: Resorts In Agra
+            - text: ","
+          - listitem [ref=e1721]:
+            - generic [ref=e1722] [cursor=pointer]: Resorts In Bhimtal
+            - text: ","
+          - listitem [ref=e1723]:
+            - generic [ref=e1724] [cursor=pointer]: Resorts In Bordi
+            - text: ","
+          - listitem [ref=e1725]:
+            - generic [ref=e1726] [cursor=pointer]: GraResorts In Br Hills
+            - text: ","
+          - listitem [ref=e1727]:
+            - generic [ref=e1728] [cursor=pointer]: Resorts In Chikmagalur
+            - text: ","
+          - listitem [ref=e1729]:
+            - generic [ref=e1730] [cursor=pointer]: Resorts In Cochin
+            - text: ","
+          - listitem [ref=e1731]:
+            - generic [ref=e1732] [cursor=pointer]: Resorts In Darjeeling
+            - text: ","
+          - listitem [ref=e1733]:
+            - generic [ref=e1734] [cursor=pointer]: Resorts In Dehradun
+            - text: ","
+          - listitem [ref=e1735]:
+            - generic [ref=e1736] [cursor=pointer]: Resorts In Dharamshala
+            - text: ","
+          - listitem [ref=e1737]:
+            - generic [ref=e1738] [cursor=pointer]: Resorts In Gorai
+            - text: ","
+          - listitem [ref=e1739]:
+            - generic [ref=e1740] [cursor=pointer]: Resorts In Jaipur
+            - text: ","
+          - listitem [ref=e1741]:
+            - generic [ref=e1742] [cursor=pointer]: Resorts In Jaisalmer
+            - text: ","
+          - listitem [ref=e1743]:
+            - generic [ref=e1744] [cursor=pointer]: Resorts In Jodhpur
+            - text: ","
+          - listitem [ref=e1745]:
+            - generic [ref=e1746] [cursor=pointer]: Resorts In Kanakapura
+            - text: ","
+          - listitem [ref=e1747]:
+            - generic [ref=e1748] [cursor=pointer]: Resorts In Kollam
+            - text: ","
+          - listitem [ref=e1749]:
+            - generic [ref=e1750] [cursor=pointer]: Resorts In Kotagiri
+            - text: ","
+          - listitem [ref=e1751]:
+            - generic [ref=e1752] [cursor=pointer]: Resorts In Lucknow
+            - text: ","
+          - listitem [ref=e1753]:
+            - generic [ref=e1754] [cursor=pointer]: Resorts In Madikeri
+            - text: ","
+          - listitem [ref=e1755]:
+            - generic [ref=e1756] [cursor=pointer]: Resorts In Mahabaleshwar
+            - text: ","
+          - listitem [ref=e1757]:
+            - generic [ref=e1758] [cursor=pointer]: Resorts In Masinagudi
+            - text: ","
+          - listitem [ref=e1759]:
+            - generic [ref=e1760] [cursor=pointer]: Resorts In Matheran
+            - text: ","
+          - listitem [ref=e1761]:
+            - generic [ref=e1762] [cursor=pointer]: Resorts In Mount Abu
+            - text: ","
+          - listitem [ref=e1763]:
+            - generic [ref=e1764] [cursor=pointer]: Resorts In Mumbai
+            - text: ","
+          - listitem [ref=e1765]:
+            - generic [ref=e1766] [cursor=pointer]: Resorts In Munnar
+            - text: ","
+          - listitem [ref=e1767]:
+            - generic [ref=e1768] [cursor=pointer]: Resorts In Mussoorie
+            - text: ","
+          - listitem [ref=e1769]:
+            - generic [ref=e1770] [cursor=pointer]: Resorts In Mysore
+            - text: ","
+          - listitem [ref=e1771]:
+            - generic [ref=e1772] [cursor=pointer]: Resorts In Nainital
+            - text: ","
+          - listitem [ref=e1773]:
+            - generic [ref=e1774] [cursor=pointer]: Resorts In Neemrana
+            - text: ","
+          - listitem [ref=e1775]:
+            - generic [ref=e1776] [cursor=pointer]: Resorts In Kodaikanal
+      - article [ref=e1780]:
+        - generic [ref=e1781]:
+          - heading "Q. How to book a hotel online with MakeMyTrip?" [level=2] [ref=e1782]
+          - generic [ref=e1785]:
+            - text: A. Booking a hotel online is easy through MakeMyTrip. All you need to do first is to download our app on your Android or iOS device or simply use your computer. On the app, tap on the Hotels section on the top left corner and enter the details of the city, the area or the
+            - link "hotel" [ref=e1786] [cursor=pointer]:
+              - /url: https://www.makemytrip.com/hotels/
+            - text: . Fill out the check-in and check-out dates, along with the other details and tap Search. Use the Sort & Filter options so that you can book one as per your convenience. You can also choose hotels according to user reviews and ratings. The same follows on our site.
+        - generic [ref=e1787]:
+          - heading "Q. How to find the cheapest hotel deals in any city?" [level=2] [ref=e1788]
+          - generic [ref=e1791]:
+            - text: A. MakeMyTrip, being the best hotel-booking site in the country, offers several discounts on budget hotels as well. If you are looking for the
+            - link "cheapest hotels" [ref=e1792] [cursor=pointer]:
+              - /url: https://www.makemytrip.com/hotels/cheap-hotels.htm
+            - text: with amazing deals on the app, you can tap on Sort & Filter option and drag down the Price option from Rs.0 to Rs.500 or from Rs.0 to Rs.1000. Choose from the various amenities you would need during your stay including access to Wi-Fi, room service and in-house restaurants. The list will first show you the cheapest one on top. You can also sort by prices from Low to High, scroll down the list and find your preferred ones with great discounts.
+        - generic [ref=e1793]:
+          - heading "Q. How to find the best hotels near me?" [level=2] [ref=e1794]
+          - generic [ref=e1797]:
+            - text: A. If you are travelling to a city for the first time and are looking for hotels in the best areas, it is easy to find them on our website and our app. Let’s say, you are going to Goa and planning to book one near the most happening beaches. Once you have hit the Search option, you will find a list of all the hotels in
+            - link "North Goa" [ref=e1798] [cursor=pointer]:
+              - /url: https://www.makemytrip.com/hotels/hotels-in-north_goa-goa.html
+            - text: near the famed beach areas including Baga and Calangute. You can even find out which of the areas are ideal for couples and families. Similarly, if you are looking for booking
+            - link "hotels in Mumbai" [ref=e1799] [cursor=pointer]:
+              - /url: https://www.makemytrip.com/hotels/mumbai-hotels.html
+            - text: ", you can either book ones that are near the city’s major business districts, tourist areas and transportation hubs."
+        - generic [ref=e1800]:
+          - heading "Q. Where can I find current deals and offers of MakeMyTrip?" [level=2] [ref=e1801]
+          - generic [ref=e1804]:
+            - text: A. MakeMyTrip offers plenty of
+            - link "deals and offers" [ref=e1805] [cursor=pointer]:
+              - /url: https://www.makemytrip.com/daily-deals/hotels-coupon-offers/
+            - text: on luxury and budget hotels in India in all the cities, on a daily basis. However, these are available for a limited time and they are subject to change the next day. You can look for these deals while you are about to book the hotel after narrowing down your choices. On the app, you can check a property that has ‘MMT Exclusive Deal’ button below its discounted rate. By tapping on it, you would know how many offers are available.
+      - generic [ref=e1807]:
+        - generic [ref=e1808]:
+          - link [ref=e1809] [cursor=pointer]:
+            - /url: https://www.instagram.com/makemytrip/
+          - link [ref=e1811] [cursor=pointer]:
+            - /url: https://x.com/makemytrip
+          - link [ref=e1813] [cursor=pointer]:
+            - /url: https://in.linkedin.com/company/makemytrip.com?open=outside
+          - link [ref=e1815] [cursor=pointer]:
+            - /url: https://www.facebook.com/makemytrip/
+        - paragraph [ref=e1818]: © 2025 MAKEMYTRIP PVT. LTD.
+  - generic [ref=e1821] [cursor=pointer]:
+    - textbox "Where do you want to go?" [ref=e1822]
+    - img "search" [ref=e1823] [cursor=pointer]
+```
